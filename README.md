@@ -47,7 +47,6 @@
 ├── icons/                  service icons, referenced as [service-name].svg
 ├── meta/                   favicons, web manifest, README banner
 ├── dictionary.md           canonical attribute-pill vocabulary
-└── agent-style-standard.md voice & style standard for entry prose
 ```
 
 ## Tech
