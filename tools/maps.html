@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">maps</span></p>
 
     <h1>Maps</h1>
-    <p class="updated">last updated <b>2026-08-02</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-11-20</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Google Maps logs everywhere you go by default: Timeline and Location
@@ -126,47 +126,6 @@
 
     <p class="section-label">recommendations</p>
 
-    <!-- Apple Maps -->
-    <article class="provider a-blue reveal" id="apple-maps">
-      <div class="p-head">
-        <span class="p-icon"><img src="../icons/applemaps.svg" alt="" loading="lazy" onerror="this.style.display='none'"></span><h3>Apple Maps</h3>
-        <span class="verdict">the ecosystem pick</span>
-      </div>
-      <div class="meta">
-        <span>🍎 apple only</span><span>closed source</span><span>free</span>
-      </div>
-      <p>
-        Apple Maps is a solid default for iPhone users, and Apple's privacy
-        stance here is <strong>genuinely stronger than Google's</strong>:
-        route and traffic processing happens on-device where possible, and it
-        uses randomized identifiers instead of a persistent account-linked
-        history. It's still Apple-only, though, and the map data itself is
-        closed.
-      </p>
-      <div class="pros-cons">
-        <div class="pros">
-          <h5>good</h5>
-          <ul>
-            <li>On-device processing for much of routing and traffic data</li>
-            <li>Randomized identifiers instead of persistent account tracking for traffic reporting</li>
-            <li>No separate app needed for iPhone users; already the default</li>
-          </ul>
-        </div>
-        <div class="cons">
-          <h5>mind the</h5>
-          <ul>
-            <li>iOS/macOS only; no meaningful option for other platforms</li>
-            <li>Closed, proprietary map data: nothing to audit independently</li>
-            <li>Signed-in Apple ID users still get some personalization tied to their account</li>
-          </ul>
-        </div>
-      </div>
-      <div class="p-foot">
-        <span class="price"><b>free</b></span>
-        <span><a href="https://maps.apple.com" rel="noopener">maps.apple.com →</a></span>
-      </div>
-    </article>
-
     <!-- CoMaps -->
     <article class="provider a-green reveal" id="comaps">
       <div class="p-head">
@@ -185,6 +144,12 @@
         over governance concerns about Organic Maps' for-profit Estonian parent
         company.
       </p>
+      <p>
+        CoMaps says about 250,000 people use it. It's all volunteers and
+        adopted a constitution in October 2026. It's also in talks to join the
+        Software Freedom Conservancy, a nonprofit that hosts open source
+        projects.
+      </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
@@ -192,6 +157,7 @@
             <li>No account required for any feature</li>
             <li>Fully open source, auditable codebase and map data</li>
             <li>Strong offline map support out of the box</li>
+            <li>Map updates roughly weekly, without an app update</li>
           </ul>
         </div>
         <div class="cons">
@@ -199,7 +165,7 @@
           <ul>
             <li>OpenStreetMap data can lag commercial maps on business listings</li>
             <li>No real-time traffic data the way Google or Apple provide</li>
-            <li>Smaller community-maintained project than the big commercial maps</li>
+            <li>All-volunteer project, with governance still being formalized</li>
           </ul>
         </div>
       </div>
@@ -224,14 +190,19 @@
         configure almost everything about how the map looks and behaves.
         There's no account required. The trade-off for all that
         configurability is a steeper learning curve than a polished commercial
-        app.
+        app. OsmAnd says search is its most common complaint and has rebuilt
+        it for version 5.5, still in test builds in late October 2026.
+      </p>
+      <p>
+        On Android, map downloads send a random ID that OsmAnd's policy says
+        it logs with your IP address. A setting turns the ID off.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
             <li>Highly configurable: map layers, routing profiles, units, all adjustable</li>
-            <li>Strong offline navigation, not just offline viewing</li>
+            <li>Full offline navigation with turn-by-turn directions</li>
             <li>No account required</li>
           </ul>
         </div>
@@ -240,13 +211,61 @@
           <ul>
             <li>Interface is denser and less polished than mainstream map apps</li>
             <li>Same OpenStreetMap data trade-offs as CoMaps on listings/traffic</li>
-            <li>Some advanced features sit behind a one-time paid unlock on certain platforms</li>
+            <li>Free version caps map downloads; contour lines need paid Maps+</li>
+            <li>Android map downloads send a random ID; a setting turns it off</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b> · some platforms have a paid unlock for extras</span>
+        <span class="price"><b>free</b> · capped map downloads, with paid Maps+ and Pro plans</span>
         <span><a href="https://osmand.net" rel="noopener">osmand.net →</a></span>
+      </div>
+    </article>
+
+    <!-- Apple Maps -->
+    <article class="provider a-blue reveal" id="apple-maps">
+      <div class="p-head">
+        <span class="p-icon"><img src="../icons/applemaps.svg" alt="" loading="lazy" onerror="this.style.display='none'"></span><h3>Apple Maps</h3>
+        <span class="verdict">the ecosystem pick</span>
+      </div>
+      <div class="meta">
+        <span>🍎 apple only</span><span>closed source</span><span>free</span>
+      </div>
+      <p>
+        Apple Maps is a solid default for iPhone users, and Apple's privacy
+        stance here is <strong>genuinely stronger than Google's</strong>.
+        Apple says it ties usage to rotating identifiers instead of your Apple
+        Account, and it blurs your precise location within 24 hours.
+      </p>
+      <p>
+        Ads began appearing in search results in the US and Canada in August
+        2026. Apple says they target only on context, like your search terms.
+        Its pages offer no setting to turn them off, only to withhold your
+        location. The apps are Apple-only, and the map data is closed.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h5>good</h5>
+          <ul>
+            <li>Rotating random IDs instead of account-linked usage history</li>
+            <li>Precise location blurred within 24 hours</li>
+            <li>Synced Recents and Visited Places unreadable by Apple (two-factor on)</li>
+            <li>Works without signing in to an Apple Account</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h5>mind the</h5>
+          <ul>
+            <li>Apps for Apple devices only; a website works in some desktop browsers</li>
+            <li>Closed, proprietary map data: nothing to audit independently</li>
+            <li>Ads in search results (US and Canada, since August 2026)</li>
+            <li>Signed-in Apple ID users still get some personalization tied to their account</li>
+          </ul>
+        </div>
+      </div>
+      <div class="p-foot">
+        <span class="price"><b>free</b></span>
+        <span><a href="https://maps.apple.com" rel="noopener">maps.apple.com →</a></span>
       </div>
     </article>
 
@@ -257,22 +276,29 @@
         <span class="verdict">the offline-navigation pick</span>
       </div>
       <div class="meta">
-        <span>closed source</span><span>no account</span><span>free tier</span>
+        <span>closed source</span><span>openstreetmap</span><span>no account</span><span>free tier</span>
       </div>
       <p>
-        Magic Earth is proprietary but privacy-positioned: core map browsing,
-        search, and turn-by-turn navigation are <strong>free with no account
-        required</strong>. Offline maps, traffic-aware navigation, and activity
-        recording now sit behind a paid Premium subscription. It's a reasonable
-        middle ground if you want navigation from a privacy-conscious vendor
-        but aren't committed to the OpenStreetMap-only ecosystem.
+        Magic Earth is proprietary but privacy-positioned. It comes from the
+        Dutch company Magic Lane and uses OpenStreetMap data with its own
+        layers added. Core browsing, search, and turn-by-turn navigation are
+        <strong>free with no account required</strong>. Offline maps, live
+        traffic, and activity recording need paid Premium. You can buy it
+        through Apple or Google, or as a one-year code on its website.
+      </p>
+      <p>
+        Its published data table says online searches and routes are logged for
+        80 days for billing claims. It also says anonymized GPS samples go to
+        an outside traffic provider. An account is optional, for activities
+        and syncing favorites only.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
             <li>Core navigation works free and without an account</li>
-            <li>Privacy-conscious positioning from the vendor</li>
+            <li>Offline routing and search send no requests</li>
+            <li>Website purchase avoids Apple or Google billing</li>
             <li>Turn-by-turn navigation quality closer to commercial apps</li>
           </ul>
         </div>
@@ -280,7 +306,9 @@
           <h5>mind the</h5>
           <ul>
             <li>Offline maps, live traffic, and trip recording now need paid Premium</li>
-            <li>Closed-source: map data and app internals aren't independently auditable</li>
+            <li>Closed-source app: its internals can't be independently audited</li>
+            <li>Online searches and routes are kept for 80 days</li>
+            <li>Anonymized GPS samples go to a third-party traffic provider</li>
             <li>Smaller company and community than the open-source options</li>
           </ul>
         </div>
@@ -302,25 +330,31 @@
       </div>
       <p>
         Kagi Maps comes from the team behind the Kagi search engine and brings
-        the same privacy-focused approach to mapping. <strong>It's worth being
-        honest about where it stands</strong>: it's a newer, smaller product
-        than everything else on this page, with less track record and a
-        narrower feature set so far.
+        the same privacy-focused approach to mapping. <strong>It's still an
+        early-stage product.</strong> It's a website only, with apps listed as
+        coming soon, and Kagi's release notes call its directions and
+        navigation work ongoing.
+      </p>
+      <p>
+        Kagi says it doesn't track or store your search history or location.
+        Its privacy page says the map loads content from Apple Maps, Yelp,
+        TripAdvisor, and Mapbox (a US mapping company) in your browser.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Privacy-focused approach consistent with Kagi's broader product line</li>
-            <li>Backed by a company with an existing track record on privacy in search</li>
+            <li>Kagi says it doesn't track or store searches or location</li>
+            <li>Backed by a company with a privacy track record in search</li>
+            <li>Optional layer favors independent businesses over chains</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Earlier-stage product than the rest of this list: fewer features, less maturity</li>
-            <li>Smaller user base means less real-world battle-testing so far</li>
-            <li>Best evaluated directly before relying on it as a primary navigation tool</li>
+            <li>Earlier-stage than the rest of this list: fewer features, less battle-testing</li>
+            <li>Website only; apps listed as coming soon</li>
+            <li>Loads Apple Maps, Mapbox, Yelp, and TripAdvisor content in your browser</li>
           </ul>
         </div>
       </div>
@@ -340,19 +374,19 @@
         </thead>
         <tbody>
           <tr>
-            <td class="name">Apple Maps</td><td>proprietary</td><td class="part">partial</td><td class="no">apple id for extras</td>
-          </tr>
-          <tr>
             <td class="name">CoMaps</td><td>OpenStreetMap</td><td class="yes">full</td><td class="yes">no</td>
           </tr>
           <tr>
             <td class="name">OsmAnd</td><td>OpenStreetMap</td><td class="yes">full</td><td class="yes">no</td>
           </tr>
           <tr>
-            <td class="name">Magic Earth</td><td>proprietary</td><td class="yes">full</td><td class="yes">no</td>
+            <td class="name">Apple Maps</td><td>proprietary</td><td class="part">partial</td><td class="no">apple id for extras</td>
           </tr>
           <tr>
-            <td class="name">Kagi Maps</td><td>mixed / check current</td><td class="part">check current</td><td class="part">check current</td>
+            <td class="name">Magic Earth</td><td>OpenStreetMap + own layers</td><td class="yes">full (premium)</td><td class="yes">no</td>
+          </tr>
+          <tr>
+            <td class="name">Kagi Maps</td><td>mixed (Mapbox, Apple Maps, OpenStreetMap)</td><td class="part">check current</td><td class="part">check current</td>
           </tr>
         </tbody>
       </table>
@@ -366,8 +400,8 @@
         business listings and real-time traffic.</strong> A restaurant that
         closed last month might still show up; rush-hour rerouting won't be
         as sharp as Google's. That's the trade-off for a map with no
-        tracking and no central company deciding what you see: for most
-        navigation needs it's a fair trade, but know it going in.
+        tracking and no central company deciding what you see, and for most
+        navigation needs it's a fair one.
       </p>
     </div>
 

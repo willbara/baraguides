@@ -1460,6 +1460,7 @@ window.SITE_INDEX = [
     "pills": [
       "mvno",
       "minimal data collection",
+      "crypto accepted",
       "paid"
     ]
   },
@@ -1493,14 +1494,14 @@ window.SITE_INDEX = [
     "pills": [
       "cloud",
       "no account",
-      "free"
+      "free tier"
     ]
   },
   {
-    "name": "Le Chat",
+    "name": "Vibe (formerly Le Chat)",
     "category": "ai tools",
     "page": "tools/ai-tools.html",
-    "anchor": "le-chat",
+    "anchor": "vibe-formerly-le-chat",
     "pills": [
       "cloud",
       "🇫🇷 france",
@@ -1543,12 +1544,14 @@ window.SITE_INDEX = [
     ]
   },
   {
-    "name": "Apple Maps",
-    "category": "maps",
-    "page": "tools/maps.html",
-    "anchor": "apple-maps",
+    "name": "llama.cpp (LM Studio)",
+    "category": "ai tools",
+    "page": "tools/ai-tools.html",
+    "anchor": "llama-cpp-lm-studio",
     "pills": [
-      "🍎 apple only",
+      "local-first",
+      "works offline",
+      "no account",
       "closed source",
       "free"
     ]
@@ -1580,12 +1583,24 @@ window.SITE_INDEX = [
     ]
   },
   {
+    "name": "Apple Maps",
+    "category": "maps",
+    "page": "tools/maps.html",
+    "anchor": "apple-maps",
+    "pills": [
+      "🍎 apple only",
+      "closed source",
+      "free"
+    ]
+  },
+  {
     "name": "Magic Earth",
     "category": "maps",
     "page": "tools/maps.html",
     "anchor": "magic-earth",
     "pills": [
       "closed source",
+      "openstreetmap",
       "no account",
       "free tier"
     ]

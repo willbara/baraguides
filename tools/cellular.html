@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">cellular</span></p>
 
     <h1>Cellular Services</h1>
-    <p class="updated">last updated <b>2026-08-02</b> · 4 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-11-20</b> · 4 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Your carrier knows your location at all times; that's how cell networks
@@ -113,15 +113,35 @@
     <div class="criteria">
       <div class="crit">
         <h4>identity at signup</h4>
-        <p>One end wants your real name, ID scan, and SSN; the other just an email address and a card (or crypto). This is what sets them apart here more than anything else.</p>
+        <p>One end wants your real name, ID scan, and SSN; the other just a payment method and a ZIP code or email address, or nothing at all. This is what sets them apart here more than anything else.</p>
       </div>
       <div class="crit">
         <h4>data retention &amp; logging</h4>
-        <p>It comes down to what's kept, for how long, and who it's shared with — data brokers, ad networks, or just what regulation requires.</p>
+        <p>It comes down to what's kept, for how long, and who it's shared with: data brokers, ad networks, or just what regulation requires.</p>
       </div>
       <div class="crit">
         <h4>coverage trade-off</h4>
         <p>Smaller, privacy-focused providers often ride on a major network's towers but with less retail presence and support; know what you're giving up.</p>
+      </div>
+    </div>
+
+    <p class="section-label">plain-english key</p>
+    <div class="criteria">
+      <div class="crit">
+        <h4>eSIM</h4>
+        <p>A SIM built into your phone that you set up by scanning a QR code. It needs a recent phone that isn't locked to another carrier.</p>
+      </div>
+      <div class="crit">
+        <h4>MVNO</h4>
+        <p>A carrier that rents a big network's towers instead of building its own. You get normal phone service from the smaller company.</p>
+      </div>
+      <div class="crit">
+        <h4>KYC (know your customer)</h4>
+        <p>The identity checks a carrier runs before it turns on a line, such as an ID scan or your Social Security number.</p>
+      </div>
+      <div class="crit">
+        <h4>IMSI</h4>
+        <p>The ID number on your SIM that your phone shows every cell tower it connects to. It normally never changes, so it can be used to follow you.</p>
       </div>
     </div>
 
@@ -137,20 +157,31 @@
         <span>us only</span><span>mvno</span><span>minimal data collection</span><span>paid</span>
       </div>
       <p>
-        Cape is a US-based mobile carrier built around the explicit promise of
-        <strong>minimal data collection and no third-party data broker
+        Cape is a US mobile carrier built around
+        <strong>minimal data collection and no data broker
         relationships</strong>: the things a typical carrier sells off as a
-        side business. It works like a normal phone plan; the difference is
-        what happens to your data behind the scenes.
+        side business. It works like a normal phone plan. It uses other
+        carriers' towers but designs its own SIMs and runs its own network
+        core (the system that handles your calls, texts, and data). Cape left
+        beta in January 2026 and raised $100 million in March 2026.
+      </p>
+      <p>
+        It asks for a ZIP code and a payment method, and it doesn't collect
+        your name or street address. Cape says an outside audit by Trail of
+        Bits found no violation of its call-log claims. It also rotates the
+        ID your SIM shows to cell towers (the IMSI) every day on supported
+        phones. Like every US carrier, it must answer lawful government
+        requests, so Cape keeps as little data as it can.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Privacy-by-design as the core pitch, not an add-on</li>
-            <li>No data broker relationships selling your usage and location data</li>
-            <li>Normal phone-plan experience: a full SIM, not just data</li>
-            <li>Daily IMSI/identifier rotation, plus two free secondary numbers</li>
+            <li>Never sells your data; no data broker deals</li>
+            <li>Collects no name or street address</li>
+            <li>Call and text logs deleted after one day</li>
+            <li>Rotates your SIM's ID (IMSI) daily on supported phones</li>
+            <li>Two free secondary numbers, text-only for now</li>
             <li>Public partnerships with EFF and GrapheneOS</li>
           </ul>
         </div>
@@ -158,13 +189,15 @@
           <h5>mind the</h5>
           <ul>
             <li>US-only coverage</li>
-            <li>Newer company, shorter track record than legacy carriers</li>
-            <li>Still requires some signup information to activate service and bill you</li>
+            <li>$99 a month, taxes and fees included</li>
+            <li>Needs a recent, unlocked, eSIM-compatible phone</li>
+            <li>ID rotation is experimental and works on only some phones</li>
+            <li>Newer company: out of beta only since January 2026</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>paid</b> · plan-based pricing</span>
+        <span class="price"><b>paid</b> · $99/month, taxes and fees included ($70 for life if you join by 12/31/26)</span>
         <span><a href="https://cape.co" rel="noopener">cape.co →</a></span>
       </div>
     </article>
@@ -176,37 +209,47 @@
         <span class="verdict">the anonymity-leaning pick</span>
       </div>
       <div class="meta">
-        <span>mvno</span><span>minimal data collection</span><span>paid</span>
+        <span>mvno</span><span>minimal data collection</span><span>crypto accepted</span><span>paid</span>
       </div>
       <p>
-        Phreeli is another privacy-positioned MVNO, and it leans toward
-        <strong>minimal data collection and reduced signup friction</strong>.
-        Nicholas Merrill founded it, after spending over a decade fighting an
-        FBI National Security Letter and founding the Calyx Institute: a
-        stronger privacy pedigree than a quick "smaller player" glance suggests.
-        It's smaller and newer than the major carriers, so compare it directly
-        against Cape for current coverage and pricing before committing.
+        Phreeli is a US mobile carrier that launched in December 2025 and
+        runs on T-Mobile's network. Nicholas Merrill founded it after spending
+        over a decade fighting an FBI National Security Letter and founding
+        the Calyx Institute. eSIM service needs
+        <strong>just a ZIP code and a payment method</strong>, which is far
+        less than a big carrier asks for.
+      </p>
+      <p>
+        Phreeli says it can't offer 100% anonymous service. Your phone's
+        hardware ID is tied to your number, and T-Mobile keeps its own records
+        of your activity. Phreeli's Double-Blind Armadillo design aims to keep
+        your payments separate from your phone use. Its white paper says the
+        launch version is simpler and still relies on trusting one of
+        Phreeli's own systems not to link them.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Privacy-leaning positioning similar to Cape</li>
-            <li>MVNO model: full phone service, not just data</li>
-            <li>Founded by Nicholas Merrill, longtime FBI National Security Letter challenger and Calyx Institute founder</li>
+            <li>Signs up with just a ZIP code and a payment method</li>
+            <li>Plans from $25 a month, taxes and fees included</li>
+            <li>Pay by card or cryptocurrency</li>
+            <li>Full phone service on T-Mobile's network</li>
+            <li>Founded by Nicholas Merrill, a longtime FBI National Security Letter challenger</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Its "Double-Blind Armadillo" privacy claim is, by Phreeli's own whitepaper, a simplified version of the protocol it's named after</li>
-            <li>Smaller and less independently verified than the bigger names here</li>
-            <li>Coverage and exact data practices should be checked directly before signing up</li>
+            <li>Launch version of its privacy design is simplified</li>
+            <li>Smaller and less independently verified than Cape</li>
+            <li>Physical SIM orders need your name and address</li>
+            <li>T-Mobile keeps its own records of your activity</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>paid</b> · plan-based pricing</span>
+        <span class="price"><b>paid</b> · from $25/month, taxes and fees included</span>
         <span><a href="https://phreeli.com" rel="noopener">phreeli.com →</a></span>
       </div>
     </article>
@@ -224,29 +267,35 @@
         Silent Link is an eSIM you can buy with cryptocurrency and activate
         with <strong>no identity verification at all</strong>. It's not a
         phone-plan replacement: there's no physical SIM, no retail presence,
-        no contract. But it's excellent for travel data or a burner number
-        that was never tied to your name in the first place.
+        no contract, and no voice calls. But it's excellent for travel data or
+        a line that was never tied to your name in the first place.
+      </p>
+      <p>
+        Plans are pay as you go. Silent Link's FAQ says its internet gateways
+        are in Poland, so your traffic exits there. Some plans add a US or UK
+        number that can receive texts but can't call or send them.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>No identity verification required to purchase or activate</li>
-            <li>Cryptocurrency payment accepted, breaking the payment-to-identity link too</li>
-            <li>Good fit for travel data and short-term, burner-style use</li>
+            <li>No identity verification to buy or activate</li>
+            <li>Accepts Bitcoin, Lightning, Monero, and other crypto</li>
+            <li>No data caps or expiry on your balance</li>
+            <li>Suits travel data and short-term use</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>eSIM-only: needs compatible hardware, no physical SIM option</li>
-            <li>Not designed as a primary, everyday phone line</li>
-            <li>Data-focused; voice/SMS support varies by plan</li>
+            <li>eSIM only: needs a compatible, unlocked phone</li>
+            <li>No voice calls; number plans only receive texts</li>
+            <li>Traffic exits through gateways in Poland</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>paid</b> · prepaid data plans</span>
+        <span class="price"><b>paid</b> · pay as you go, from $0.83/GB in Europe</span>
         <span><a href="https://silent.link" rel="noopener">silent.link →</a></span>
       </div>
     </article>
@@ -265,13 +314,15 @@
         company behind NordVPN. It's <strong>convenience-focused</strong>: buy
         a data plan for the country you're visiting in the app, install the
         eSIM, done. The privacy story is reasonable for what it is, but it's
-        built for traveler convenience first, anonymity second.
+        built for traveler convenience first, anonymity second. Saily has also
+        added an optional US phone number for calls and texts, and that one
+        requires ID verification.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Fast, app-based setup for travel data in dozens of countries</li>
+            <li>Fast, app-based setup for travel data in 200+ countries and regions</li>
             <li>Backed by an established, well-resourced company</li>
             <li>No physical SIM swapping while traveling</li>
           </ul>
@@ -279,9 +330,9 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Requires an account and payment details, not anonymous like Silent Link</li>
-            <li>Data-only plans in most regions, not full voice/SMS service</li>
-            <li>Positioned for convenience, not as a hardened anonymity tool</li>
+            <li>Needs a Google, Apple, or Microsoft sign-in, plus payment details</li>
+            <li>Data only, plus an optional US number that needs ID verification</li>
+            <li>Built for traveler convenience, not hardened anonymity</li>
           </ul>
         </div>
       </div>
@@ -301,16 +352,16 @@
         </thead>
         <tbody>
           <tr>
-            <td class="name">Cape</td><td class="part">standard signup info</td><td>card</td><td>MVNO</td>
+            <td class="name">Cape</td><td class="part">ZIP code + payment</td><td>card</td><td>MVNO</td>
           </tr>
           <tr>
-            <td class="name">Phreeli</td><td class="part">standard signup info</td><td>card</td><td>MVNO</td>
+            <td class="name">Phreeli</td><td class="part">ZIP code + payment</td><td>card, crypto</td><td>MVNO</td>
           </tr>
           <tr>
-            <td class="name">Silent Link</td><td class="yes">none</td><td>crypto, card</td><td>eSIM only</td>
+            <td class="name">Silent Link</td><td class="yes">none</td><td>crypto</td><td>eSIM only</td>
           </tr>
           <tr>
-            <td class="name">Saily</td><td class="no">account + payment</td><td>card</td><td>eSIM only</td>
+            <td class="name">Saily</td><td class="no">account + payment</td><td>card, PayPal, Apple/Google Pay</td><td>eSIM only</td>
           </tr>
         </tbody>
       </table>
@@ -328,6 +379,15 @@
         it's sold to data brokers afterward. These tools reduce data-broker
         exposure and signup-identity linkage; they don't make you invisible
         to the network operator.
+      </p>
+      <p>
+        <strong>A proposed FCC rule could end light-ID signup.</strong> In
+        April 2026 the FCC proposed that US carriers collect each new
+        customer's name, home address, government ID number, and an alternate
+        phone number. It also asked whether they should keep those records for
+        four years after service ends. It is still a proposal, and Cape and
+        Phreeli have both spoken out against it. If it becomes final, carriers
+        like them would have to collect far more.
       </p>
     </div>
 

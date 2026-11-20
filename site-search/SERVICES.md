@@ -558,7 +558,7 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 ##### Phreeli · *the anonymity-leaning pick*
 
-`mvno` · `minimal data collection` · `paid`
+`mvno` · `minimal data collection` · `crypto accepted` · `paid`
 
 ##### Silent Link · *the anonymous esim pick*
 
@@ -576,9 +576,9 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 ##### Duck.ai · *the no-account pick*
 
-`cloud` · `no account` · `free`
+`cloud` · `no account` · `free tier`
 
-##### Le Chat · *the eu-jurisdiction pick*
+##### Vibe (formerly Le Chat) · *the eu-jurisdiction pick*
 
 `cloud` · `🇫🇷 france` · `free tier`
 
@@ -594,11 +594,11 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 `local-first` · `works offline` · `no account` · `free`
 
+##### llama.cpp (LM Studio) · *the desktop-app pick*
+
+`local-first` · `works offline` · `no account` · `closed source` · `free`
+
 ### Maps
-
-##### Apple Maps · *the ecosystem pick*
-
-`🍎 apple only` · `closed source` · `free`
 
 ##### CoMaps · *the open-source pick*
 
@@ -608,9 +608,13 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 `open source` · `openstreetmap` · `works offline` · `no account` · `free tier`
 
+##### Apple Maps · *the ecosystem pick*
+
+`🍎 apple only` · `closed source` · `free`
+
 ##### Magic Earth · *the offline-navigation pick*
 
-`closed source` · `no account` · `free tier`
+`closed source` · `openstreetmap` · `no account` · `free tier`
 
 ##### Kagi Maps · *the early-stage pick*
 

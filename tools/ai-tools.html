@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">ai-tools</span></p>
 
     <h1>AI Tools</h1>
-    <p class="updated">last updated <b>2026-08-02</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-11-20</b> · 6 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Mainstream AI chatbots typically log and train on your conversations by
@@ -134,54 +134,59 @@
         <span class="verdict">the no-account pick</span>
       </div>
       <div class="meta">
-        <span>cloud</span><span>no account</span><span>free</span>
+        <span>cloud</span><span>no account</span><span>free tier</span>
       </div>
       <p>
-        Duck.ai is DuckDuckGo's AI chat product. It sits in front of several
-        model providers and <strong>explicitly strips identifying metadata
-        before requests reach them</strong>, so the model provider answers the
-        question without learning who asked it. There's no account required
-        and no cost.
+        Duck.ai is DuckDuckGo's AI chat. It forwards your prompts to providers
+        such as OpenAI and Anthropic. It <strong>strips identifying details
+        like your IP address first</strong>, so the provider answers without
+        learning who asked. DuckDuckGo says providers agree not to train on
+        your chats. Two open models run in sealed hardware, so even their host
+        can't read your prompts. A third party scans uploaded files for child
+        abuse images.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>No account or sign-in needed to use it at all</li>
-            <li>Strips metadata before forwarding to underlying model providers</li>
-            <li>Free, with access to multiple model options</li>
+            <li>No account or sign-in needed</li>
+            <li>Strips your IP address before forwarding to providers</li>
+            <li>Two models with hardware-sealed privacy</li>
+            <li>Chats saved on your device, with optional encrypted backup</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Still a cloud service: your prompt content does leave your device</li>
-            <li>Relies on DuckDuckGo's middleman role being implemented as described</li>
-            <li>No persistent history by design, which also means no continuity across sessions</li>
+            <li>Still a cloud service: your prompts leave your device</li>
+            <li>Daily limit, and the best models need a paid plan</li>
+            <li>Relies on DuckDuckGo's middleman role working as described</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b></span>
+        <span class="price"><b>free</b> with a daily limit · paid plans from $9.99/mo</span>
         <span><a href="https://duck.ai" rel="noopener">duck.ai →</a></span>
       </div>
     </article>
 
-    <!-- Le Chat -->
-    <article class="provider a-blue reveal" id="le-chat">
+    <!-- Vibe (formerly Le Chat) -->
+    <article class="provider a-blue reveal" id="vibe-formerly-le-chat">
       <div class="p-head">
-        <span class="p-icon"><img src="../icons/lechat.svg" alt="" loading="lazy" onerror="this.style.display='none'"></span><h3>Le Chat</h3>
+        <span class="p-icon"><img src="../icons/lechat.svg" alt="" loading="lazy" onerror="this.style.display='none'"></span><h3>Vibe (formerly Le Chat)</h3>
         <span class="verdict">the eu-jurisdiction pick</span>
       </div>
       <div class="meta">
         <span>cloud</span><span>🇫🇷 france</span><span>free tier</span>
       </div>
       <p>
-        Le Chat is built by Mistral AI, a French company operating under
-        <strong>GDPR jurisdiction</strong>: a meaningfully different legal
-        environment from US-based providers. Model quality is competitive
-        with the mainstream options, and the company behind it takes a
-        generally privacy-conscious stance.
+        Vibe is Mistral AI's assistant, renamed from Le Chat in May 2026.
+        Mistral is a French company under
+        <strong>GDPR jurisdiction</strong> (the EU's data protection law), a
+        different legal setting from US-based providers.
+        <strong>It trains its models on free and Pro chats unless you opt out
+        in settings.</strong> Chats are kept until you delete them, and
+        Temporary Chat skips saving and training.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -189,19 +194,20 @@
           <ul>
             <li>GDPR jurisdiction gives users enforceable data rights</li>
             <li>Competitive model quality against mainstream closed alternatives</li>
-            <li>Privacy-conscious company positioning, not just policy text</li>
+            <li>Temporary Chat mode skips saving and training</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Still a cloud service with the usual account/login data trail</li>
-            <li>Jurisdiction helps with legal recourse, not with the trust question itself</li>
+            <li>Trains on free and Pro chats unless you opt out</li>
+            <li>The opt-out does not cover Labs and preview models</li>
+            <li>Account and login data trail</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b> tier · paid tiers for higher usage</span>
+        <span class="price"><b>free</b> tier · Pro $14.99/mo</span>
         <span><a href="https://chat.mistral.ai" rel="noopener">chat.mistral.ai →</a></span>
       </div>
     </article>
@@ -216,32 +222,40 @@
         <span>cloud</span><span>zero-knowledge</span><span>free tier</span>
       </div>
       <p>
-        Lumo is Proton's AI assistant, part of the same ecosystem as Proton Mail
-        and Proton VPN. Stored chat history uses <strong>zero-access
-        encryption</strong>, so Proton can't read what's saved, though like any
-        chatbot, it processes your prompts in plaintext to generate a response.
-        Proton says it doesn't train models on user conversations, in line with
-        the privacy-first stance of the rest of its product line.
+        Lumo is Proton's AI assistant. Stored chats use <strong>zero-access
+        encryption</strong>, so Proton can't read what's saved, but like any
+        chatbot, Lumo reads your prompts in plaintext to answer them. It runs
+        open-source models on Proton's own servers. Proton says it keeps no
+        logs and doesn't train on your chats, except for optional feedback on
+        its Apertus model.
+      </p>
+      <p>
+        In October 2026, 404 Media reported that CEO Andy Yen called a request
+        to security-test new code "loser thinking". The
+        <a href="email-providers.html#proton-mail">Proton Mail</a> card has
+        more.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Zero-access encryption for stored chat history, not just encryption at rest</li>
+            <li>Zero-access encryption for stored chat history</li>
             <li>No training on user conversations, by policy</li>
+            <li>Guest chats need no account</li>
             <li>Backed by Proton's broader privacy-first track record</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>Lumo reads your prompts in plaintext while answering</li>
             <li>Best integrated if you're already using other Proton products</li>
-            <li>Model quality and feature breadth still trail the largest frontier labs</li>
+            <li>Model quality and features trail the largest frontier labs</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b> tier · paid with Proton plans, or standalone Lumo Plus ~$13/mo</span>
+        <span class="price"><b>free</b> tier · paid with Proton plans, or standalone Lumo Plus $12.99/mo</span>
         <span><a href="https://proton.me/lumo" rel="noopener">proton.me/lumo →</a></span>
       </div>
     </article>
@@ -256,32 +270,39 @@
         <span>cloud</span><span>no logs</span><span>crypto accepted</span><span>free tier</span>
       </div>
       <p>
-        Venice AI positions itself around a <strong>no-logging</strong> claim,
-        with a censorship-resistant angle: you get access to less-restricted
-        model outputs than mainstream providers typically allow. It takes
-        crypto payment, which keeps the payment trail off the usual financial
-        rails.
+        Venice AI is built around a <strong>no-logging</strong> claim and
+        less-restricted models than mainstream providers allow. Venice says it
+        doesn't store your prompts or replies, and your chat history stays in
+        your browser, though it does record details like your IP address. Most
+        open models run under a no-retention promise. Frontier models from
+        OpenAI, Anthropic and others are labeled "Anonymous": Venice hides who
+        you are, but the provider sees your prompt and, Venice warns, may keep
+        it. Pro adds models in sealed hardware (a trusted execution
+        environment) and an end-to-end encrypted option. Yearly plans can be
+        paid in Bitcoin.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>No-logging as the core privacy claim</li>
-            <li>Crypto-payment friendly, avoiding a card-to-identity link</li>
-            <li>Less restrictive model access than many mainstream chat products</li>
+            <li>Venice says it stores no prompts or replies</li>
+            <li>Chat history stays in your browser</li>
+            <li>Pro adds hardware-verified and end-to-end encrypted models</li>
+            <li>Fewer content restrictions than most chat products</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>"No logging" is a policy claim, not something independently audited here</li>
-            <li>Uncensored-model angle means less guardrail moderation: know what you're opting into</li>
-            <li>Smaller, newer company than the legacy AI labs</li>
+            <li>No-logging is a policy claim on most models</li>
+            <li>Frontier models may keep your prompt at their provider</li>
+            <li>Records your IP address and browser details</li>
+            <li>Fewer guardrails: know what you're opting into</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b> tier · paid for higher usage</span>
+        <span class="price"><b>free</b> tier (10 text prompts a day) · Pro $18/mo</span>
         <span><a href="https://venice.ai" rel="noopener">venice.ai →</a></span>
       </div>
     </article>
@@ -296,40 +317,92 @@
         <span>local-first</span><span>works offline</span><span>no account</span><span>free</span>
       </div>
       <p>
-        Ollama runs open-weight LLMs <strong>entirely on your own
-        hardware</strong>: nothing ever leaves your machine, which makes it the
-        maximalist privacy option on this page. There's no provider to trust
-        because there's no provider in the loop. That privacy story is
-        specifically about local models, though: Ollama now also ships Ollama
-        Cloud, an optional paid tier that runs larger models on Ollama's own
-        servers through the same CLI, and that doesn't carry the same
-        no-provider guarantee. The trade-off on local models is still real: you
-        need decent hardware (a capable GPU helps a lot), and the open-weight
-        models you can run locally are generally weaker than the top closed
-        frontier models.
+        Ollama runs open-weight models (AI models you can download and run
+        yourself) <strong>entirely on your own hardware</strong>. Nothing
+        leaves your machine, so there's no provider to trust. It only listens
+        on your own computer unless you change that.
+      </p>
+      <p>
+        That covers local models only. Ollama also offers cloud models, pay per
+        use or from $20 a month, and says it never logs or trains on those
+        prompts. They do leave your machine, and a setting turns cloud off.
+        Keep Ollama updated and off the open internet. Before version 0.17.1, a
+        critical flaw ("Bleeding Llama") let anyone who could reach a server
+        read its memory, including other people's chats.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Nothing leaves your device on local models: no third party to trust at all</li>
-            <li>No account, no subscription, no logging by definition for local use</li>
+            <li>Local models send nothing off your device</li>
+            <li>No account or subscription needed for local use</li>
             <li>Works offline once models are downloaded</li>
+            <li>Open source under the MIT license</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Needs decent hardware: a weak laptop will run small models slowly</li>
-            <li>Open-weight models generally lag top closed frontier models in capability</li>
-            <li>Optional Ollama Cloud tier sends prompts to Ollama's servers; the local privacy story doesn't apply there</li>
-            <li>You're responsible for keeping models and the runtime updated</li>
+            <li>Needs decent hardware: a weak laptop runs small models slowly</li>
+            <li>Local models generally lag top closed models</li>
+            <li>Optional cloud models send prompts to Ollama's servers</li>
+            <li>You update it yourself, and a critical flaw was fixed in 0.17.1</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b> · hardware is the real cost</span>
+        <span class="price"><b>free</b> locally · optional cloud from $20/mo · hardware is the real cost</span>
         <span><a href="https://ollama.com" rel="noopener">ollama.com →</a></span>
+      </div>
+    </article>
+
+    <!-- llama.cpp (LM Studio) -->
+    <article class="provider a-aqua reveal" id="llama-cpp-lm-studio">
+      <div class="p-head">
+        <span class="p-icon"><img src="../icons/lmstudio.svg" alt="" loading="lazy" onerror="this.style.display='none'"></span><h3>llama.cpp (LM Studio)</h3>
+        <span class="verdict">the desktop-app pick</span>
+      </div>
+      <div class="meta">
+        <span>local-first</span><span>works offline</span><span>no account</span><span>closed source</span><span>free</span>
+      </div>
+      <p>
+        llama.cpp is the open-source engine (MIT license) behind most local AI
+        apps, and LM Studio is the easiest way to use it. It's a desktop app
+        for Windows, macOS and Linux that runs open-weight models
+        <strong>entirely on your own computer</strong>. Its privacy policy says
+        the app has no telemetry and your chats and documents never leave your
+        device.
+      </p>
+      <p>
+        The app is closed source, so no one outside the company can check those
+        claims, though the engine underneath can be inspected. LM Studio also
+        makes Bionic, a separate agent app with optional cloud models from $20
+        a month. llama.cpp had several 2026 security flaws in its model-file
+        reader and network-sharing server.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h5>good</h5>
+          <ul>
+            <li>Chats and documents stay on your device</li>
+            <li>No account needed for local use</li>
+            <li>Free for personal and work use</li>
+            <li>Built-in model search and a local server for other apps</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h5>mind the</h5>
+          <ul>
+            <li>Closed-source app: its privacy claims can't be verified</li>
+            <li>Bionic's cloud models send prompts off your device</li>
+            <li>Update checks and model searches contact LM Studio's servers</li>
+            <li>Load model files only from sources you trust</li>
+          </ul>
+        </div>
+      </div>
+      <div class="p-foot">
+        <span class="price"><b>free</b> · optional cloud plans from $20/mo · hardware is the real cost</span>
+        <span><a href="https://lmstudio.ai" rel="noopener">lmstudio.ai →</a></span>
       </div>
     </article>
 
@@ -346,16 +419,19 @@
             <td class="name">Duck.ai</td><td>cloud</td><td class="yes">no</td><td>metadata stripped before reaching model provider</td>
           </tr>
           <tr>
-            <td class="name">Le Chat</td><td>cloud</td><td class="part">optional for basic use</td><td>GDPR jurisdiction; no training claimed</td>
+            <td class="name">Vibe</td><td>cloud</td><td class="part">optional for basic use</td><td>GDPR jurisdiction; trains on free chats unless you opt out</td>
           </tr>
           <tr>
-            <td class="name">Lumo</td><td>cloud</td><td class="no">yes</td><td>E2EE history; no training on user data</td>
+            <td class="name">Lumo</td><td>cloud</td><td class="part">optional for basic use</td><td>zero-access encrypted history; no training on user data</td>
           </tr>
           <tr>
-            <td class="name">Venice AI</td><td>cloud</td><td class="part">optional for basic use</td><td>no-logging claimed</td>
+            <td class="name">Venice AI</td><td>cloud</td><td class="part">optional for basic use</td><td>no-logging claimed; hardware-verified modes on Pro</td>
           </tr>
           <tr>
-            <td class="name">Ollama</td><td class="yes">local</td><td class="yes">no</td><td>n/a, nothing leaves your device</td>
+            <td class="name">Ollama</td><td class="yes">local</td><td class="yes">no</td><td>n/a locally, nothing leaves your device</td>
+          </tr>
+          <tr>
+            <td class="name">LM Studio</td><td class="yes">local</td><td class="yes">no</td><td>n/a locally; no telemetry, per its own policy</td>
           </tr>
         </tbody>
       </table>
@@ -371,9 +447,11 @@
         acquired, or simply not be telling the truth; there's no way to
         verify it the way you can verify a zero-knowledge encryption claim.
         Calibrate trust accordingly, and weigh company track record alongside
-        the policy text itself. <strong>Ollama is the only option here that
-        removes the trust question entirely</strong>: by removing the third
-        party, there's no policy to trust or distrust in the first place.
+        the policy text itself. <strong>Ollama and LM Studio are the only
+        options here that remove the trust question</strong>: by removing the
+        third party, there's no policy to trust or distrust in the first
+        place. Both also sell optional cloud models, which put a provider back
+        in the loop.
       </p>
     </div>
 
