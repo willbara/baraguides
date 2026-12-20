@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">browsers</span></p>
 
     <h1>Browsers &amp; Search</h1>
-    <p class="updated">last updated <b>2026-12-10</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-19</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Your browser sees everything you do online, which makes it the single biggest
@@ -172,21 +172,17 @@
         <span>chromium</span><span>open source</span><span>ad blocking</span><span>anti-fingerprinting</span><span>free</span>
       </div>
       <p>
-        Brave is a direct Chromium derivative (not a fork), which keeps it close to
-        upstream and gives it a security edge over Gecko-based alternatives. It ships
-        with aggressive ad and tracker blocking, one of the <strong>most thorough
-        anti-fingerprinting implementations in any mainstream browser</strong>, and a
-        shields system that works without a separate extension layer. The BAT crypto
-        rewards it's known for are entirely opt-in, and you can switch them off in
-        under a minute.
+        Brave is a browser built on Chromium (the engine behind Chrome), with
+        aggressive ad and tracker blocking. Its defenses against fingerprinting
+        (sites recognizing you without cookies) are among the <strong>most
+        thorough in any mainstream browser</strong>. Its BAT crypto rewards are
+        opt-in and easy to switch off.
       </p>
       <p>
-        <strong>Brave Origin</strong> is a paid variant that removes features not
-        essential to privacy or security, including the Leo AI assistant, Rewards,
-        Wallet, VPN, and Tor, plus usage pings and crash logs. The standalone desktop
-        build leaves them out entirely. On Android, iOS, or the regular desktop app,
-        Origin is an upgrade that turns them off. It's a one-time ~$59.99 and
-        <strong>free on Linux</strong>. Origin checks your purchase with blind tokens
+        <strong>Brave Origin</strong> is a paid variant without the extras: the
+        Leo AI assistant, Rewards, Wallet, VPN, Tor, usage pings, and crash logs.
+        It's a one-time ~$59.99 and <strong>free on Linux</strong>, as a separate
+        desktop app or an upgrade. Origin checks your purchase with blind tokens
         (Privacy Pass), which Brave says never link your device to your account.
       </p>
       <div class="pros-cons">
@@ -276,20 +272,18 @@
         <span>chromium</span><span>open source</span><span>ad blocking</span><span>no account</span><span>free</span>
       </div>
       <p>
-        Helium is a lean open-source Chromium browser built on ungoogled-chromium
-        (Chromium with Google's services removed) by a small team called imput, which
-        funds it through user sponsorships. The privacy defaults are strong: trackers
-        and third-party cookies are blocked out of the box by its own build of
-        uBlock Origin, and the attack surface is kept small by
-        <strong>deliberately omitting</strong> sync and a built-in password manager.
-        DRM is no longer omitted: from version 0.23.1.1 (December 2026), Helium can
-        play protected streaming media through Google's Widevine, which it does not
-        preinstall. The first site that needs it gets an install prompt, then a
-        per-site permission request like the one for a camera, and you can block it
-        elsewhere by default or turn protected content off, which removes Widevine.
-        It runs on macOS, Windows, and Linux only. It's still in beta, so it's not a
-        daily-driver replacement yet, but it's genuinely interesting for purists who
-        want even less than Brave Origin.
+        Helium is a lean open-source browser built on ungoogled-chromium (Chromium
+        with Google's services removed). A small team called imput funds it
+        through sponsorships. Its own build of uBlock Origin blocks trackers and
+        third-party cookies, and it <strong>deliberately omits</strong> sync and a
+        password manager.
+      </p>
+      <p>
+        Since version 0.23.1.1 (December 2026), it can play protected video
+        through Google's Widevine. It isn't preinstalled: Helium asks before
+        installing it and again for each site. Helium is still in beta, so it's
+        not a daily driver yet, but it suits purists who want even less than Brave
+        Origin.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -328,22 +322,18 @@
         <span>gecko</span><span>anti-fingerprinting</span><span>open source</span><span>free</span>
       </div>
       <p>
-        Mullvad and the Tor Project (the group behind Tor Browser) develop this
-        browser together, using the same hardened Firefox base as Tor Browser but
-        without the Tor network attached. The strategy is different from most
-        "private browser" pitches:
-        <strong>it aims to make you look identical to every other Mullvad Browser
-        user</strong>, because a shared, locked-down fingerprint fights tracking far
-        better than per-user randomization. It pairs naturally with Mullvad VPN, but
-        it works perfectly well with no VPN at all. Treat it as a secondary for
-        sensitive browsing instead of a daily driver.
+        Mullvad and the Tor Project (the group behind Tor Browser) build this
+        browser together. It is Tor Browser's hardened Firefox base without the
+        Tor network. <strong>It aims to make you look identical to every other
+        Mullvad Browser user.</strong> A shared fingerprint (the traits sites use
+        to recognize you) fights tracking better than random ones. It works fine
+        without Mullvad VPN.
       </p>
       <p>
-        In October 2026, the Tor Project said it is keeping its technical work with
-        Mullvad but pausing joint promotion. This followed criticism of a personal
-        donation by a Mullvad co-owner to a Swedish political party. Tor also
-        reworded how it describes the browser on its own channels. The browser is
-        still updated, and version 16.0 came out on 29 October 2026.
+        In October 2026, the Tor Project paused joint promotion but said the
+        technical work continues. This followed criticism of a Mullvad co-owner's
+        donation to a Swedish political party. The browser is still updated, and
+        version 16.0 came out on 29 October 2026.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -481,19 +471,17 @@
         <span>🇺🇸 usa</span><span>🍎 apple only</span><span>webkit</span><span>closed source</span><span>free</span>
       </div>
       <p>
-        Orion is a WebKit browser from Kagi, the paid search engine, built by a small
-        team and funded by its users instead of ads. Its content blocker is the main
-        draw on both macOS and iOS: EasyList, EasyPrivacy, and AdGuard's base list run
-        by default, and you can add any Adblock Plus-style filter list or type in
-        custom rules of your own. It's highly customizable too, with vertical and
-        compact tabs, profiles, and programmable buttons, and it runs Chrome and
-        Firefox extensions on Safari's engine, so it's <strong>the pick if you want
-        WebKit with real control over blocking</strong>. Kagi says it collects no
-        usage telemetry. The platform story matters just as much, though. Kagi ended
-        development of the Linux and Windows versions on 2 October 2026, so Orion is
-        now a macOS and iOS browser, and the Linux beta has stopped receiving updates.
-        Kagi has promised to release the Linux and Windows code, but no release had
-        been confirmed as of November 2026.
+        Orion is a WebKit browser from Kagi, the paid search engine, funded by its
+        users instead of ads. Its content blocker is the main draw: EasyList,
+        EasyPrivacy, and AdGuard's base list run by default, and you can add your
+        own filter lists and rules. It runs Chrome and Firefox extensions too, so
+        it's <strong>the pick if you want WebKit with real control over
+        blocking</strong>. Kagi says it collects no usage telemetry (reports on
+        how you use it).
+      </p>
+      <p>
+        It's now for macOS and iOS only. Kagi ended the Linux and Windows versions
+        in October 2026, then published their code for others to take over.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -509,7 +497,7 @@
           <h5>mind the</h5>
           <ul>
             <li>The blocker can't filter URL parameters (even with uBlock Origin) or run snippet filters, so it covers less than uBlock Origin on Firefox</li>
-            <li>Only some components are public, so you can't read the browser's code</li>
+            <li>Mac and iPhone browser code is only partly public</li>
             <li>No third-party audit has confirmed the telemetry claim, and nobody has published fingerprinting-resistance tests</li>
             <li>It inherits WebKit's vulnerabilities, and nobody has measured how fast Orion ships patches next to Safari</li>
             <li>Sync works only between Apple devices</li>

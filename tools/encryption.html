@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">encryption</span></p>
 
     <h1>Encryption</h1>
-    <p class="updated">last updated <b>2026-11-09</b> · 3 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-19</b> · 3 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Full-disk and container encryption means a lost or stolen device is a
@@ -144,20 +144,18 @@
         <span>open source</span><span>audited</span><span>desktop app</span><span>hidden volumes</span><span>free</span>
       </div>
       <p>
-        VeraCrypt is the successor to TrueCrypt and the obvious default. It's open
-        source and works the same way on Windows, macOS, and Linux. Its
-        <strong>hidden volumes</strong> let a decoy password open an innocent-looking
-        volume while your real data stays hidden. It has been maintained since
-        TrueCrypt shut down in 2014, and independent audits came in 2016 (Quarkslab)
-        and 2020 (Fraunhofer SIT, for Germany's cybersecurity agency).
+        VeraCrypt is the successor to TrueCrypt and the obvious default on
+        Windows, macOS, and Linux. Its <strong>hidden volumes</strong> let a decoy
+        password open an innocent-looking volume while your real data stays
+        hidden. Independent audits came in 2016 (Quarkslab) and 2020 (Fraunhofer
+        SIT).
       </p>
       <p>
-        In early 2026, Microsoft suspended the account that signs VeraCrypt's Windows
-        drivers and boot loader, then said it would restore it. Version 1.26.29 (June
-        2026) added Argon2id, a newer way to turn your password into a key. It also
-        fixed a Windows bug that could weaken hidden volumes in file containers made
-        with 1.26.6 to 1.26.28, so recreate any you rely on. If you encrypt a Windows
-        system drive, rebuild your Rescue Disk when VeraCrypt asks.
+        In early 2026, Microsoft suspended the account that signs its Windows
+        drivers, then said it would restore it. Version 1.26.29 fixed a Windows
+        bug that could weaken hidden volumes in file containers made with 1.26.6
+        to 1.26.28, so recreate any you rely on. Run the latest release for
+        further security fixes, and rebuild your Rescue Disk when VeraCrypt asks.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -203,6 +201,10 @@
         drive" on Ubuntu, Fedora, and most others. It's open source and used almost
         everywhere on Linux.
       </p>
+      <p>
+        cryptsetup, the tool that manages LUKS, shipped an important security
+        update in November 2026 (version 2.8.9). Keep your system updated.
+      </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
@@ -240,20 +242,19 @@
       </div>
       <p>
         BitLocker is Windows' built-in encryption, and it beats leaving a drive
-        unencrypted. <strong>It's closed source</strong>, so unlike VeraCrypt you
-        can't check what it does, and Microsoft controls all of it. Full BitLocker
-        needs Windows Pro or Enterprise. Home gets a simpler "device encryption"
-        instead. The bigger catch is the recovery key. If you sign in with a Microsoft account,
-        automatic device encryption <strong>uploads the key to that account</strong>,
-        so Microsoft holds a copy. Forbes reported in January 2026 that Microsoft gave
-        the FBI keys for three laptops in a Guam fraud case. Microsoft says it can't
-        hand over keys that were never uploaded. On Pro or Enterprise, you choose where
-        the key goes.
+        unencrypted. <strong>It's closed source</strong>, and full BitLocker needs
+        Windows Pro or Enterprise. Home gets a simpler "device encryption". The
+        bigger catch is that signing in with a Microsoft account <strong>uploads
+        your recovery key to it</strong>. Forbes reported in January 2026 that
+        Microsoft gave the FBI keys for three laptops. Microsoft says it can't
+        hand over keys that were never uploaded.
       </p>
       <p>
-        In May 2026, a researcher published YellowKey, a USB-stick bypass for Windows
-        11 drives unlocked by the TPM (the computer's security chip) alone. Microsoft
-        fixed it on 9 June and says a startup PIN also protects against it.
+        In May 2026 a researcher published YellowKey, a USB-stick bypass for
+        drives unlocked by the TPM (the computer's security chip) alone. Microsoft
+        fixed it in June. In November, other researchers showed that physical
+        attackers can reset the PIN guess limit on some PCs. Use a startup PIN
+        longer than six digits.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -272,6 +273,7 @@
             <li>Full control over key storage requires Pro/Enterprise, not Home</li>
             <li>No plausible deniability and no cross-platform volumes</li>
             <li>TPM-only unlock beaten by YellowKey in May 2026; fixed in June</li>
+            <li>Physical attackers can reset PIN guess limits on some PCs</li>
           </ul>
         </div>
       </div>

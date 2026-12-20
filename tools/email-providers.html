@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">email</span></p>
 
     <h1>Email Providers</h1>
-    <p class="updated">last updated <b>2026-11-04</b> · 6 recommendations + pgp tools · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-19</b> · 6 recommendations + pgp tools · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Email is where everything else lives: password resets, receipts, your real name.
@@ -175,21 +175,19 @@
         <span>🇨🇭 switzerland</span><span>zero-knowledge</span><span>partially open source</span><span>audited</span><span>free tier</span>
       </div>
       <p>
-        Proton Mail is the most technically capable encrypted provider you can get.
-        Mail between Proton users is end-to-end encrypted automatically, everything at
-        rest is zero-access, and the apps are polished enough that nobody in your
-        family will complain. The wider ecosystem (Calendar, Drive, VPN, Pass,
-        SimpleLogin aliases) makes it a clean <strong>one-stop Google exit</strong>,
-        and the <a href="vpns.html">VPN bundle</a> discount is genuinely good value.
+        Proton Mail is the most technically capable encrypted provider you can
+        get. Mail between Proton users is end-to-end encrypted, and the apps are
+        polished enough that nobody in your family will complain. With Calendar,
+        Drive, VPN, and Pass, it's a clean <strong>one-stop Google exit</strong>,
+        and the <a href="vpns.html">VPN bundle</a> is good value.
       </p>
       <p>
-        Proton keeps little data, but Swiss courts can order it to hand over what it
-        <strong>does</strong> hold. That has meant billing records, and Swiss law
-        can force it to log the IP address of a single account too. Proton has also
-        faced fresh criticism. In October 2026, 404 Media reported that CEO Andy Yen
-        called a request to security-test new code "loser thinking" and pushed staff
-        to use more AI. Proton cancelled planned staff re-interviews about AI use and
-        admitted it had been too blunt, but some users say they are leaving.
+        Swiss courts can order Proton to hand over what it <strong>does</strong>
+        hold, such as billing records, or make it log one account's IP address. In
+        October 2026, 404 Media reported that CEO Andy Yen called a request to
+        security-test new code "loser thinking" and pushed staff to use more AI.
+        Proton cancelled planned staff re-interviews and admitted it had been too
+        blunt, but some users say they are leaving.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -501,6 +499,11 @@
         mail client or a package manager verifies a signature, <strong>GnuPG is
         usually doing the work underneath</strong>.
       </p>
+      <p>
+        In November 2026, the GnuPG project fixed a critical flaw in GPGME, the
+        library many apps use to talk to GnuPG. A crafted key could trigger it.
+        Update GPGME to 2.3.1 or later, or install your system's patched package.
+      </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
@@ -539,6 +542,10 @@
         distribution of GnuPG</strong>: you get the reference cryptography without
         touching a terminal.
       </p>
+      <p>
+        In November 2026, a critical flaw turned up in GPGME, a building block
+        inside Gpg4win. Version 5.1.2 fixes it, so update if you haven't.
+      </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
@@ -554,6 +561,7 @@
             <li>The GpgOL/Web add-in for the new web-based Outlook is still labeled experimental by Gpg4win itself</li>
             <li>That web add-in only supports standard Microsoft 365 accounts so far</li>
             <li>Inherits GnuPG's LibrePGP side of the standards split</li>
+            <li>Versions before 5.1.2 have a critical flaw</li>
           </ul>
         </div>
       </div>

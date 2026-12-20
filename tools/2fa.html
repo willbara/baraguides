@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">2fa</span></p>
 
     <h1>2FA &amp; Hardware Keys</h1>
-    <p class="updated">last updated <b>2026-11-04</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-19</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       A second factor means a stolen password isn't enough. The jump from
@@ -229,21 +229,16 @@
       </div>
       <p>
         The Nitrokey 3 does the same job as the YubiKey (USB-A or USB-C, with NFC)
-        with <strong>open-source, updatable firmware</strong>. You can audit what
-        runs on the key, and flaws get patched instead of forcing you to buy a new
-        key. It's made in Germany with a transparent supply chain. The ecosystem is a little younger,
-        so check your critical services against Nitrokey's compatibility notes
-        before going all-in.
+        with <strong>open-source, updatable firmware</strong>. It's made in
+        Germany. Check your important services against its compatibility notes
+        first. A separate chip from NXP guards OpenPGP and smartcard keys, and
+        Nitrokey says its inner workings can't be reviewed.
       </p>
       <p>
-        The key also holds a separate security chip made by NXP. Nitrokey says its
-        inner workings can't be reviewed. It guards OpenPGP and smartcard keys, but
-        passkeys rely on the main chip's protections instead.
-      </p>
-      <p>
-        Only the Nitrokey 3A Mini has official FIDO certification (Level 1, since
-        August 2024), so check the model if a service demands a certified key.
-        Nitrokey raised its prices by 10% in May 2026.
+        Only the 3A Mini model has official FIDO certification (Level 1). Nitrokey
+        says it passed the tougher Level 2 in December 2026, which needs new
+        firmware and a factory reset that erases passkeys. FIDO's public list
+        still showed Level 1 on 19 December. Prices rose 10% in May 2026.
       </p>
       <div class="pros-cons">
         <div class="pros">

@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">messaging</span></p>
 
     <h1>Messengers</h1>
-    <p class="updated">last updated <b>2026-11-04</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-19</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Before picking a messenger, frame it as <strong>platform replacement</strong>:
@@ -185,22 +185,20 @@
         <span>🇺🇸 usa</span><span>e2ee always</span><span>metadata-resistant</span><span>open source</span><span>free</span>
       </div>
       <p>
-        Signal is the current gold standard, and not just by reputation. Its encryption
-        design, the Signal Protocol, has been <strong>studied by cryptographers more than
-        any other consumer messenger's</strong> and holds up. Everyone else borrows it.
-        It's also already built to withstand future quantum computers when a chat starts,
-        with the same protection rolling out to ongoing messages. It keeps almost no
-        metadata (subpoena responses have famously contained just two timestamps), hides
-        the sender from Signal's own servers (called sealed sender), and has disappearing
-        messages built in. It also looks like a normal app, which is why you can actually
-        get your group chats to move here. Use it for anything sensitive, and it's reliable
-        on every platform for everything else.
+        Signal is the current gold standard. Cryptographers have <strong>studied
+        its encryption design more than any other consumer messenger's</strong>,
+        and it holds up. It's built to withstand future quantum computers when a
+        chat starts, with the same protection rolling out to ongoing messages. It
+        keeps almost no metadata (who talks to whom, and when). It also looks like
+        a normal app, so your group chats may actually move here. Since November
+        2026 it also tries to stop phone assistants, such as Siri, from reading
+        your chats.
       </p>
       <p>
-        On Android, <strong>Molly</strong> is a hardened copy of Signal that encrypts the
-        messages stored on your phone and works with Tor through the Orbot app. It uses
-        the same network and contacts, but its last release was 31 July 2026 and it now
-        trails Signal's own updates, so check that it's current before relying on it.
+        On Android, <strong>Molly</strong> is a hardened copy of Signal that
+        encrypts messages stored on your phone and works with Tor through the
+        Orbot app. Its last release was 31 July 2026 and it trails Signal's
+        updates, so check that it's current.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -241,19 +239,17 @@
         <span>🍎 apple only</span><span>e2ee</span><span>closed source</span><span>free</span>
       </div>
       <p>
-        iMessage is a reasonable secondary for everyday conversation between Apple
-        devices: messages are end-to-end encrypted (E2EE, so only you and the recipient
-        can read them), there's zero setup, and it's a real step up from SMS or
-        unencrypted RCS. The trust model is simple: <strong>you're trusting Apple
-        entirely</strong>. Since iOS 26.5, green-bubble chats with Android can be E2EE
-        over RCS (the modern replacement for SMS) too. It's still beta, though, the
-        Android side has to use Google Messages, and both carriers have to support it
-        (AT&amp;T, T-Mobile, and Verizon are all on Apple's list), so you'll fall back to
-        unencrypted RCS or SMS when it isn't available. iCloud backups are a separate
-        trap: <strong>they're not E2EE until you turn on Advanced Data Protection</strong>,
-        an iCloud setting that encrypts your backups so Apple can't read them. A useful
-        way to think about it: Signal for anything sensitive, iMessage as the baseline for
-        people who won't install Signal.
+        iMessage is a reasonable choice for everyday chat between Apple devices,
+        with zero setup. Messages are end-to-end encrypted (E2EE, so only you and
+        the recipient can read them). <strong>You're trusting Apple
+        entirely.</strong> Since iOS 26.5, chats with Android can be E2EE over RCS
+        (the replacement for SMS). That's still in beta, and it depends on your
+        carrier and on Google Messages.
+      </p>
+      <p>
+        iCloud backups are a separate trap: <strong>they're not E2EE until you
+        turn on Advanced Data Protection</strong>. Use Signal for anything
+        sensitive, and iMessage for people who won't install it.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -291,20 +287,17 @@
         <span>no identifier required</span><span>e2ee always</span><span>open source</span><span>metadata-resistant</span><span>free</span>
       </div>
       <p>
-        SimpleX is genuinely interesting if you face serious surveillance: there are
-        <strong>no user IDs whatsoever</strong>, not even phone numbers or usernames.
-        Messages pass through one-way relay queues (temporary mailboxes on servers) that
-        nobody can piece together into a map of who talks to whom, so the privacy comes
-        from the design instead of a promise. It's newer and less battle-tested than
-        Signal, but it's the most privacy-forward design you can get in a consumer
-        messenger right now.
+        SimpleX suits people who face serious surveillance: it has <strong>no user
+        IDs at all</strong>, not even phone numbers or usernames. Messages pass
+        through one-way relay queues (temporary mailboxes on servers), so nobody
+        can map who talks to whom. It's newer and less battle-tested than Signal.
       </p>
       <p>
-        Since April 2026 it also has public channels (launched in beta) for broadcasting
-to an audience. The company behind it is for-profit, opened a crowdfunding round
-in August 2026, and is rolling out two optional paid extras: supporter badges
-(larger files, longer storage) and public names, whose sale starts December 12.
-SimpleX says neither adds a user identifier.
+        The for-profit company behind it opened a crowdfunding round in August
+        2026. It is adding paid supporter badges and public names, and says
+        neither adds a user identifier. Trail of Bits, a security firm, completed
+        a much deeper audit, published in November 2026. SimpleX says 49 findings
+        are resolved and 12 partly resolved, so update to version 7.1.4 or later.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -313,14 +306,14 @@ SimpleX says neither adds a user identifier.
             <li>No identifier means nothing to subpoena, leak, or piece together</li>
             <li>Privacy comes from the design, not a promise</li>
             <li>Open source, with relays you can host yourself</li>
-            <li>Independently audited twice (Trail of Bits)</li>
+            <li>Audited three times by Trail of Bits, latest in 2026</li>
             <li>Built to withstand future quantum computers</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Shorter audit history than Signal's; a third audit is still unpublished</li>
+            <li>Shorter audit history than Signal's</li>
             <li>Multi-device use and delivery still have rough edges</li>
             <li>Small network: you'll be onboarding contacts yourself</li>
             <li>For-profit company that is now crowdfunding</li>
@@ -343,19 +336,18 @@ SimpleX says neither adds a user identifier.
         <span>federated</span><span>e2ee optional</span><span>self-hostable</span><span>open source</span><span>free</span>
       </div>
       <p>
-        Matrix is a protocol (a shared set of rules) instead of a company: like email,
-        anyone can run a server and talk to every other server, and Element is the most
-        popular app for using it. That makes it <strong>messaging nobody can switch
-        off</strong>, and the right answer for communities, team chat, and people who
-        want to own their infrastructure. Know the fine print, though. End-to-end
-        encryption is available but isn't always on by default (it depends on how the
-        server and app are set up), and every server in a room can see that room's
-        metadata. Expect more friction than Signal, since this is a different use case,
-        not a replacement. Element X is the app to start with, because Element plans to
-retire the older Element Classic. Element also plans to block unverified devices
-from encrypted chats, but it postponed that in September 2026. If you'd rather host
-your own server, Element's free Server Suite Community edition is built for small,
-non-professional setups.
+        Matrix is a protocol (a shared set of rules) instead of a company: like
+        email, anyone can run a server that talks to the others. Element is its
+        most popular app. That makes it <strong>messaging nobody can switch
+        off</strong>, and the right answer for communities, teams, and people who
+        want to own their infrastructure. Expect more friction than Signal.
+      </p>
+      <p>
+        Start with Element X, because the older Element Classic is due to be
+        retired. Element also plans to block unverified devices from encrypted
+        chats, but postponed that in September 2026. In December 2026 it fixed
+        security flaws in its web and desktop apps. The worst could let a
+        malicious server read your encrypted rooms, so update to 1.12.38 or later.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -373,6 +365,7 @@ non-professional setups.
             <li>Encryption isn't guaranteed; it depends on setup</li>
             <li>Every server in a room sees its metadata</li>
             <li>Device verification and key management confuse newcomers</li>
+            <li>Critical December 2026 flaw: update to 1.12.38 or later</li>
           </ul>
         </div>
       </div>
@@ -488,22 +481,18 @@ non-professional setups.
         <span>onion-routed</span><span>no phone number</span><span>decentralized</span><span>open source</span><span>free</span>
       </div>
       <p>
-        Session sends every message through a network of community-run <strong>service
-        nodes</strong> instead of a company-run server. Each node passes the message along
-        so that none sees both sender and recipient, which means there's no central
-        operator to subpoena for your metadata. The Session Technology Foundation
-        (formerly the team behind Oxen) builds it, and you don't need a phone number or
-        email, since an account is just a generated ID.
+        Session sends messages through community-run <strong>service
+        nodes</strong> instead of a company's server, and no node sees both sender
+        and recipient. An account is just a generated ID. The Session Technology
+        Foundation builds it.
       </p>
       <p>
-        The bigger gap is that Session <strong>doesn't have forward secrecy yet</strong>,
-        so a stolen account key could expose past messages. A v2 protocol that adds it,
-        along with protection against future quantum computers, is designed but hasn't
-        shipped. Two independent research papers in 2026 also found flaws in its design, including
-weak checks that each person is who they claim to be, and Session hasn't publicly
-confirmed fixes. A 2026 funding crisis nearly shut the project down too. It now
-runs on donations with two or three developers plus volunteers, down from about
-twelve full-time.
+        The bigger gap is that Session <strong>doesn't have forward secrecy
+        yet</strong>, so a stolen account key could expose past messages. A v2
+        protocol that adds it is designed but hasn't shipped. Two research papers
+        in 2026 also found design flaws, and Session hasn't publicly confirmed
+        fixes. A 2026 funding crisis nearly shut the project down, leaving two or
+        three developers plus volunteers.
       </p>
       <div class="pros-cons">
         <div class="pros">

@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">file-sharing</span></p>
 
     <h1>File Sharing</h1>
-    <p class="updated">last updated <b>2026-11-09</b> · 4 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-19</b> · 4 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       This is a different problem from <a href="cloud-storage.html">cloud storage</a>.
@@ -137,20 +137,17 @@
         <span>open source</span><span>peer-to-peer</span><span>no account</span><span>free</span>
       </div>
       <p>
-        LocalSend is AirDrop, but cross-platform and open source. Devices on the same network
-        discover each other and transfer directly: <strong>no internet connection,
-        no server, no third party involved at all.</strong> Windows, macOS, Linux,
-        Android, and iOS all get proper native clients. If both devices are in the
-        same room or on the same Wi-Fi, this is the obvious answer.
+        LocalSend is AirDrop, but cross-platform and open source. Devices on the
+        same network transfer files <strong>directly, with no internet or
+        server</strong>. People without the app can join through a browser link,
+        but that link uses plain, unencrypted HTTP.
       </p>
       <p>
-        People without the app can still join through a browser link on the same
-        network, but that link uses plain, unencrypted HTTP. An August 2025 advisory
-        rated critical, covering version 1.17.0 and earlier, says someone on the same
-        network can pose as another device and intercept a transfer. GitHub lists no
-        patched version. In August 2026 the maintainer said both devices have verified
-        each other's certificates since 1.18.0, but the advisory was never updated.
-        Neither its site nor its repository mentions a security audit.
+        Update to 1.19.1 or later. December 2026 advisories include two rated
+        high: one let someone nearby intercept files, and another let a file's
+        name run commands on Linux. An August 2025 critical flaw is listed as
+        fixed in 1.18.0. Neither its site nor its repository mentions a security
+        audit.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -168,7 +165,7 @@
           <ul>
             <li>Works only on a shared local network</li>
             <li>Browser links are unencrypted HTTP</li>
-            <li>2025 critical advisory (1.17.0 and earlier) never updated</li>
+            <li>High-severity flaws disclosed in 2026: update to 1.19.1</li>
             <li>No security audit mentioned on its site or repo</li>
           </ul>
         </div>
