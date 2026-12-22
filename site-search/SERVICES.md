@@ -200,6 +200,18 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 `paid`
 
+##### f*ck_data_brokers · *the simplest diy pick*
+
+`open source` · `local-first` · `free`
+
+##### Delistd · *the dashboard pick*
+
+`open source` · `self-hostable` · `local-first` · `free`
+
+##### remove-your-data · *the ai-agent pick*
+
+`open source` · `free`
+
 ---
 
 ## Communication

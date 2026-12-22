@@ -523,6 +523,39 @@ window.SITE_INDEX = [
     ]
   },
   {
+    "name": "f*ck_data_brokers",
+    "category": "removal",
+    "page": "tools/data-removal.html",
+    "anchor": "f-ck-data-brokers",
+    "pills": [
+      "open source",
+      "local-first",
+      "free"
+    ]
+  },
+  {
+    "name": "Delistd",
+    "category": "removal",
+    "page": "tools/data-removal.html",
+    "anchor": "delistd",
+    "pills": [
+      "open source",
+      "self-hostable",
+      "local-first",
+      "free"
+    ]
+  },
+  {
+    "name": "remove-your-data",
+    "category": "removal",
+    "page": "tools/data-removal.html",
+    "anchor": "remove-your-data",
+    "pills": [
+      "open source",
+      "free"
+    ]
+  },
+  {
     "name": "Signal",
     "category": "messaging",
     "page": "tools/messaging.html",

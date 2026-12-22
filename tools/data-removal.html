@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">data-removal</span></p>
 
     <h1>Personal Data Removers</h1>
-    <p class="updated">last updated <b>2026-11-04</b> · 3 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-22</b> · 3 recommendations + diy tools · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Data broker sites pull together and resell your name, address, phone number,
@@ -113,8 +113,8 @@
       Manage expectations: these services reduce exposure but <em>can't</em>
       guarantee permanent removal. Brokers re-scrape public records (copy them
       again from public sources), so a name removed today can resurface within
-      months. That's why this category is a subscription:
-      <em>the removal work has to be repeated.</em>
+      months. That's why the paid services are subscriptions and the DIY tools need
+      re-running. <em>The removal work has to be repeated.</em>
     </div>
 
     <p class="section-label">what actually matters</p>
@@ -312,6 +312,155 @@
     </div>
     <p class="t-note">prices are ballpark yearly rates before promotions. Incogni costs about double month to month. Check the provider before you commit.</p>
 
+    <p class="section-label" id="diy">diy tools</p>
+    <div class="notes">
+      <p>
+        These tools are free and you run them yourself. <strong>They cost you time
+        instead of money</strong>, since you're the one handling confirmation
+        links, forms, and follow-up questions. No independent test of any of them
+        has turned up.
+      </p>
+      <p>
+        Bulk email also has a catch. It can hand your details to brokers that never
+        had them. Use a dedicated email address or alias, and read the drafted
+        letters before you send.
+      </p>
+    </div>
+
+    <!-- f*ck_data_brokers -->
+    <article class="provider a-purple reveal" id="f-ck-data-brokers">
+      <div class="p-head">
+        <h3>f*ck_data_brokers</h3>
+        <span class="verdict">the simplest diy pick</span>
+      </div>
+      <div class="meta">
+        <span>open source</span><span>local-first</span><span>free</span>
+      </div>
+      <p>
+        f*ck_data_brokers is a Python tool that writes deletion requests to data
+        brokers, drawn from the California, Oregon, and Texas registries plus
+        reviewed additions. It picks a privacy law based on where you live, Canada
+        included. <strong>Its send.html page opens each letter in your own mail
+        app</strong>, so you can use it without giving it your mailbox password.
+      </p>
+      <p>
+        It's very new, with a public history that starts in late November 2026. Its
+        author also promotes a paid service, Agent Garrett, in the project's README.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h5>good</h5>
+          <ul>
+            <li>Can send without your mail password</li>
+            <li>Broker letters leave out your street address</li>
+            <li>No extra Python packages to install</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h5>mind the</h5>
+          <ul>
+            <li>Very new project</li>
+            <li>Author promotes a paid service</li>
+            <li>Automatic sending and replies need your mail login</li>
+          </ul>
+        </div>
+      </div>
+      <div class="p-foot">
+        <span class="price"><b>free</b></span>
+        <span><a href="https://github.com/gary23w/f-ck_data_brokers" rel="noopener">github.com/gary23w →</a></span>
+      </div>
+    </article>
+
+    <!-- Delistd -->
+    <article class="provider a-orange reveal" id="delistd">
+      <div class="p-head">
+        <h3>Delistd</h3>
+        <span class="verdict">the dashboard pick</span>
+      </div>
+      <div class="meta">
+        <span>open source</span><span>self-hostable</span><span>local-first</span><span>free</span>
+      </div>
+      <p>
+        Delistd is an app you host yourself that emails data brokers from your own
+        mail account and tracks their replies in a web dashboard. Once you schedule
+        it, it re-sends after 31 days of silence, or 180 days after a broker
+        confirms deletion.
+      </p>
+      <p>
+        <strong>Change two settings before your first send.</strong> Letters include
+        every profile detail you entered unless you turn on minimal details. US and
+        Canadian profiles also get a European (GDPR) letter by default, so switch to
+        the generic template, or the California or Colorado one if you live there.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h5>good</h5>
+          <ul>
+            <li>Tracks replies and shows what needs you</li>
+            <li>Offers a smaller, verified broker list to start with</li>
+            <li>Runs from the command line or Docker</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h5>mind the</h5>
+          <ul>
+            <li>Dashboard has no login, so keep it on localhost</li>
+            <li>Default settings share more than most people need</li>
+            <li>Automatic sending needs access to your mail account</li>
+          </ul>
+        </div>
+      </div>
+      <div class="p-foot">
+        <span class="price"><b>free</b></span>
+        <span><a href="https://github.com/drumandbytes/delistd" rel="noopener">github.com/drumandbytes →</a></span>
+      </div>
+    </article>
+
+    <!-- remove-your-data -->
+    <article class="provider a-yellow reveal" id="remove-your-data">
+      <div class="p-head">
+        <h3>remove-your-data</h3>
+        <span class="verdict">the ai-agent pick</span>
+      </div>
+      <div class="meta">
+        <span>open source</span><span>free</span>
+      </div>
+      <p>
+        remove-your-data is a set of instructions and scripts that you hand to an AI
+        agent. The agent looks for your listings on people-search sites, helps you
+        opt out, and checks back to see whether they've returned. It also covers
+        California's DROP and requests under other privacy laws.
+      </p>
+      <p>
+        <strong>With a cloud AI agent, your details pass through that
+        provider.</strong> Skip this one if keeping them away from AI companies is
+        the point. CAPTCHAs and identity checks can still land back on you.
+      </p>
+      <div class="pros-cons">
+        <div class="pros">
+          <h5>good</h5>
+          <ul>
+            <li>Targets listings that actually show your details</li>
+            <li>Tracks rechecks and legal deadlines</li>
+            <li>Keeps its records on your machine</li>
+          </ul>
+        </div>
+        <div class="cons">
+          <h5>mind the</h5>
+          <ul>
+            <li>Your AI provider can see your details</li>
+            <li>Local database isn't encrypted</li>
+            <li>Many opt-out routes are marked untested</li>
+            <li>Offers to connect your inbox, so use a dedicated one</li>
+          </ul>
+        </div>
+      </div>
+      <div class="p-foot">
+        <span class="price"><b>free</b> · your AI agent may cost extra</span>
+        <span><a href="https://github.com/k7cfo/remove-your-data" rel="noopener">github.com/k7cfo →</a></span>
+      </div>
+    </article>
+
     <p class="section-label">worth knowing</p>
     <div class="notes">
       <p>
@@ -321,7 +470,7 @@
         US, it also covers government ID numbers (driver's license, passport,
         Social Security number) and alerts you to new results. It only changes
         Google Search, so the broker's own listing stays up. Use it alongside any
-        paid service above.
+        option above.
       </p>
       <p>
         <strong>California residents get a free broker-removal tool.</strong> The
@@ -335,7 +484,7 @@
         brokers launch, and old ones copy public records again. In Consumer
         Reports' August 2024 test of seven services, every participant still
         appeared on some of 13 people-search sites after four months. Budget for
-        this as a subscription.
+        it as ongoing work.
       </p>
     </div>
 
