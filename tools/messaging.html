@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">messaging</span></p>
 
     <h1>Messengers</h1>
-    <p class="updated">last updated <b>2026-12-19</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-22</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Before picking a messenger, frame it as <strong>platform replacement</strong>:
@@ -188,17 +188,19 @@
         Signal is the current gold standard. Cryptographers have <strong>studied
         its encryption design more than any other consumer messenger's</strong>,
         and it holds up. It's built to withstand future quantum computers when a
-        chat starts, with the same protection rolling out to ongoing messages. It
-        keeps almost no metadata (who talks to whom, and when). It also looks like
-        a normal app, so your group chats may actually move here. Since November
-        2026 it also tries to stop phone assistants, such as Siri, from reading
-        your chats.
+        chat starts, with the same protection rolling out to ongoing messages.
+        Since November 2026 it also tries to stop phone assistants, such as
+        Siri, from reading your chats.
       </p>
       <p>
-        On Android, <strong>Molly</strong> is a hardened copy of Signal that
-        encrypts messages stored on your phone and works with Tor through the
-        Orbot app. Its last release was 31 July 2026 and it trails Signal's
-        updates, so check that it's current.
+        Signal keeps very little metadata (who talks to whom, and when). In
+        December 2026, researcher Nadim Kobeissi argued that it could still give
+        authorities more than the two timestamps it usually hands over. For
+        example, its server can match a known username to a phone number. The
+        findings don't weaken its encryption. On Android, <strong>Molly</strong>
+        is a hardened copy of Signal that encrypts messages stored on your phone
+        and works with Tor through the Orbot app. It can trail Signal's updates,
+        so check that it's current.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -343,11 +345,13 @@
         want to own their infrastructure. Expect more friction than Signal.
       </p>
       <p>
-        Start with Element X, because the older Element Classic is due to be
-        retired. Element also plans to block unverified devices from encrypted
-        chats, but postponed that in September 2026. In December 2026 it fixed
-        security flaws in its web and desktop apps. The worst could let a
-        malicious server read your encrypted rooms, so update to 1.12.38 or later.
+        Start with Element X, because the older Element Classic is due to retire
+        at the end of December 2026. The web and desktop apps now make you
+        verify each new device when you sign in. Element also plans to block
+        unverified devices from encrypted chats, but postponed that in September
+        2026. In December 2026 it fixed security flaws in its web and desktop
+        apps. The worst could let a malicious server read your encrypted rooms,
+        so update to 1.12.38 or later.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -460,13 +464,13 @@
             <li>Smaller network than Signal's</li>
             <li>Some server-side code isn't open source</li>
             <li>Owned by a German private-equity firm since January 2026</li>
-            <li>One-time cost rose to €6</li>
+            <li>One-time cost is now €7.99 on the German App Store</li>
             <li>Disrupted by DDoS (traffic-flood) attacks in August 2026; no data compromised</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>€6</b> one-time, comitis capital (de)</span>
+        <span class="price"><b>€7.99</b> one-time (German App Store), comitis capital (de)</span>
         <span><a href="https://threema.ch" rel="noopener">threema.ch →</a></span>
       </div>
     </article>
@@ -482,17 +486,19 @@
       </div>
       <p>
         Session sends messages through community-run <strong>service
-        nodes</strong> instead of a company's server, and no node sees both sender
-        and recipient. An account is just a generated ID. The Session Technology
-        Foundation builds it.
+        nodes</strong> instead of a company's server, and no node sees both
+        sender and recipient. An account is just a generated ID. The Session
+        Technology Foundation publishes it. In December 2026 its core developers
+        joined another group, Gnosis Guild, and they still work on Session
+        there.
       </p>
       <p>
         The bigger gap is that Session <strong>doesn't have forward secrecy
         yet</strong>, so a stolen account key could expose past messages. A v2
-        protocol that adds it is designed but hasn't shipped. Two research papers
-        in 2026 also found design flaws, and Session hasn't publicly confirmed
-        fixes. A 2026 funding crisis nearly shut the project down, leaving two or
-        three developers plus volunteers.
+        protocol that adds it is designed but hasn't shipped. Two research
+        papers in 2026 also found design flaws, and Session hasn't publicly
+        confirmed fixes. A 2026 funding crisis nearly shut the project down,
+        leaving two or three developers plus volunteers.
       </p>
       <div class="pros-cons">
         <div class="pros">

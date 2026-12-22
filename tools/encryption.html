@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">encryption</span></p>
 
     <h1>Encryption</h1>
-    <p class="updated">last updated <b>2026-12-19</b> · 3 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-22</b> · 3 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Full-disk and container encryption means a lost or stolen device is a
@@ -154,8 +154,11 @@
         In early 2026, Microsoft suspended the account that signs its Windows
         drivers, then said it would restore it. Version 1.26.29 fixed a Windows
         bug that could weaken hidden volumes in file containers made with 1.26.6
-        to 1.26.28, so recreate any you rely on. Run the latest release for
-        further security fixes, and rebuild your Rescue Disk when VeraCrypt asks.
+        to 1.26.28, so recreate any you rely on. Run the latest release, and
+        rebuild your Rescue Disk when VeraCrypt asks. On Linux, a flaw in
+        1.26.31 and earlier can give full control of the computer to an attacker
+        who can already run programs as you. As of 22 December 2026, no fixed
+        version was out.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -175,12 +178,13 @@
             <li>Boot-time full-disk encryption setup is unforgiving if interrupted</li>
             <li>Last public audit was in 2020</li>
             <li>2026 Microsoft account suspension delayed Windows updates</li>
+            <li>Linux flaw in 1.26.31 and earlier has no fixed release yet</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
         <span class="price"><b>free</b>, open source</span>
-        <span><a href="https://veracrypt.fr" rel="noopener">veracrypt.fr →</a></span>
+        <span><a href="https://veracrypt.io" rel="noopener">veracrypt.io →</a></span>
       </div>
     </article>
 
@@ -254,7 +258,8 @@
         drives unlocked by the TPM (the computer's security chip) alone. Microsoft
         fixed it in June. In November, other researchers showed that physical
         attackers can reset the PIN guess limit on some PCs. Use a startup PIN
-        longer than six digits.
+        longer than six digits. Install Windows updates promptly too: Microsoft
+        fixed another physical bypass in July and a network flaw in December.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -279,7 +284,7 @@
       </div>
       <div class="p-foot">
         <span class="price"><b>free</b> with Windows Pro/Enterprise</span>
-        <span><a href="https://support.microsoft.com/windows/turn-on-device-encryption" rel="noopener">microsoft support →</a></span>
+        <span><a href="https://support.microsoft.com/en-us/windows/security/encryption/device-encryption-in-windows" rel="noopener">microsoft support →</a></span>
       </div>
     </article>
 

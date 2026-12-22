@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">social-media</span></p>
 
     <h1>Social Media</h1>
-    <p class="updated">last updated <b>2026-12-19</b> · 5 recommendations + nostr clients · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-22</b> · 5 recommendations + nostr clients · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Mainstream social media (Twitter/X, Instagram, YouTube, TikTok) runs on the
@@ -181,19 +181,19 @@
         Mastodon is the closest thing to a Twitter/X replacement that no single
         company owns. Anyone can run the software. The servers
         (<strong>instances</strong>) that run it talk to each other over
-        ActivityPub. Following someone on a different server works the same as
-        following someone on your own. Timelines are chronological, not ranked by
-        an algorithm. Version 5.0 (December 2026) added custom feeds you can
-        switch between. You can also move your account, followers included, to
-        another instance if yours goes downhill.
+        ActivityPub, so you can follow someone on a different server just like
+        someone on your own. Timelines are chronological, not ranked by an
+        algorithm. Version 5.0 (December 2026) added custom feeds you can switch
+        between.
       </p>
       <p>
-        Which instance you pick matters more here than on any centralized platform.
-        It sets your moderation experience, your default visibility, and who has
-        admin access to your account. Founder Eugen Rochko stepped down as CEO
-        in November 2025 and now advises, and Felix Hlatky is the executive director.
-        Mastodon said then that a US nonprofit holds the trademark for now, with a
-        Belgian nonprofit planned to take it over.
+        Which instance you pick matters a lot. It sets your moderation
+        experience, your default visibility, and who has admin access to your
+        account. It also decides how fast you get security fixes. A critical
+        flaw fixed on 2 December 2026 let a malicious server post as people on
+        other instances. Founder Eugen Rochko stepped down as CEO in November
+        2025 and now advises, and Felix Hlatky is the executive director.
+        Mastodon GmbH owns the trademark.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -213,6 +213,7 @@
             <li>Weaker discovery than algorithm-driven platforms</li>
             <li>Active users have fallen to under 1M</li>
             <li>Picking an instance is an extra decision newcomers don't expect</li>
+            <li>Critical impersonation flaw fixed in December 2026; check your instance updated</li>
           </ul>
         </div>
       </div>
@@ -240,11 +241,12 @@
         new, or active, same as on the platform it replaces.
       </p>
       <p>
-        The stable release is still the 0.19 line (0.19.21, October 2026), and a
-        major 1.0 version has been in beta since May 2026. Lemmy had many security
-        advisories in 2026, and two were rated high. One of them, fixed in 0.19.21, let
-        a remote server delete any account on an instance. Check that your instance
-        keeps up with updates.
+        The stable release is still the 0.19 line (0.19.22, December 2026), and
+        a major 1.0 version has been in beta since July 2026. Lemmy had many
+        security advisories in 2026, and three were rated high. One, fixed in
+        0.19.21, let a remote server delete any account on an instance. Another,
+        fixed in 0.19.22, let a remote server take over an instance's
+        communities. Check that your instance keeps up with updates.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -262,7 +264,7 @@
             <li>Far smaller than Reddit, with many thin communities</li>
             <li>Moderation and server-blocking decisions vary widely by instance</li>
             <li>Some niche communities simply don't exist yet</li>
-            <li>Many security fixes in 2026, including two rated high</li>
+            <li>Many security fixes in 2026, including three rated high</li>
           </ul>
         </div>
       </div>
@@ -285,18 +287,17 @@
         PeerTube is federated video hosting. Any instance can host and publish
         videos. Instances connect to each other, so you can browse and subscribe
         to channels across servers from one account. No recommendation algorithm
-        chases watch time, so you see what the creators you subscribe to, and your
-        instance, actually posted. Some instances also let viewers' browsers share
-        video pieces with each other (peer-to-peer). That spreads the bandwidth
-        cost instead of leaving it all on one server.
+        chases watch time. Some instances also let viewers' browsers share video
+        pieces with each other (peer-to-peer), which spreads the bandwidth cost.
       </p>
       <p>
-        PeerTube shipped several critical security fixes in 2026, the latest in
-        version 8.3.2 on October 26. That release closed a flaw in an image library
-        that a crafted file could use to run code on the server. The PeerTube team
-        says security releases are coming faster partly because of AI-assisted
-        vulnerability scans. If you use an instance, check that its admin keeps it
-        updated.
+        PeerTube shipped several critical security fixes in 2026. One, in
+        version 8.3.2 on October 26, closed a flaw in an image library that a
+        crafted file could use to run code on the server. Version 9.0.0, on
+        December 3, fixed a high-severity flaw that let a malicious instance
+        impersonate accounts on another. The PeerTube team says security
+        releases are coming faster partly because of AI-assisted vulnerability
+        scans. If you use an instance, check that its admin keeps it updated.
       </p>
       <div class="pros-cons">
         <div class="pros">

@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">storage</span></p>
 
     <h1>Cloud Storage &amp; Sync</h1>
-    <p class="updated">last updated <b>2026-12-19</b> · 11 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-22</b> · 11 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Google Drive and Dropbox can read every file you give them: that's how search,
@@ -364,11 +364,19 @@
       </div>
       <p>
         Cryptomator is a <strong>transparent encryption layer for storage you
-        already have</strong>. Point it at Dropbox, Google Drive, or OneDrive and
-        it creates a vault the provider sees only as encrypted noise. It's the
-        pragmatic answer when work, family, or inertia keeps you on a big-tech
-        cloud but the contents are nobody's business. Its mobile apps rose to
-        €29.99 in January 2026, and they rise to €39.99 on 1 January 2027.
+        already have</strong>. Point it at Dropbox, Google Drive, or OneDrive
+        and it creates a vault the provider sees only as encrypted noise. It's
+        the pragmatic answer when work, family, or inertia keeps you on a
+        big-tech cloud but the contents are nobody's business. Its mobile apps
+        rose to €29.99 in January 2026, and they rise to €39.99 on 1 January
+        2027.
+      </p>
+      <p>
+        On Android, update to version 2.1.0 or later. Versions from 1.10.0 on
+        had a flaw in automatic photo upload. If an upload stopped because you
+        had to sign in again, tapping the notification could send photos to your
+        cloud unencrypted. If you used that feature, check your cloud's main
+        folder for stray photos.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -383,8 +391,9 @@
           <h5>mind the</h5>
           <ul>
             <li>Encrypted files can't use the provider's web preview/search/sharing</li>
-            <li>Mobile apps are read-only until a one-time purchase per platform</li>
+            <li>Mobile apps are read-only until you pay, separately per platform</li>
             <li>Filename/structure metadata protection has limits; read their docs</li>
+            <li>Android before 2.1.0 could upload some photos unencrypted</li>
           </ul>
         </div>
       </div>
@@ -450,15 +459,16 @@
         plans</strong>: pay once, keep the storage. Switzerland is the company's
         legal home, and Swiss FADP applies. Your files sit in Dallas (US) or
         Luxembourg (EU), whichever region you pick. Client-side encryption is
-        <strong>a paid add-on</strong>. Out of the box, pCloud encrypts files at
-        rest like Dropbox and can still read them. Turn on the add-on if you want
-        the privacy story to match the marketing.
+        <strong>a paid add-on</strong>. Without it, pCloud encrypts files at
+        rest like Dropbox and can still read them.
       </p>
       <p>
-        In November 2026, attackers broke into pCloud Pass, the company's separate
-        password manager. pCloud says they got email addresses and encrypted
-        copies of vaults. It says master passwords and cloud storage weren't
-        affected.
+        The add-on has a known weak spot. In October 2024, ETH Zurich
+        researchers showed that a malicious pCloud server could read encrypted
+        uploads, change them, and slip in new files. pCloud called the attacks
+        theoretical. In November 2026, attackers broke into pCloud Pass, its
+        separate password manager. pCloud says they got email addresses and
+        encrypted copies of vaults, but no master passwords or cloud storage.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -474,7 +484,7 @@
           <ul>
             <li>No Swiss data center: storage regions are US (Dallas) or EU (Luxembourg) only</li>
             <li>Client-side encryption is <strong>not on by default</strong>: it's a separate paid add-on</li>
-            <li>Without that add-on, pCloud can read your files like any standard cloud</li>
+            <li>2024 ETH Zurich study: a malicious server could defeat the add-on</li>
             <li>Lifetime plans bet on the company's longevity for a very long time</li>
             <li>Free accounts are deleted after 12 months of inactivity</li>
             <li>November 2026 breach hit its separate password manager</li>
@@ -590,19 +600,24 @@
         <span>client-side encryption option</span><span>proprietary crypto</span><span>not independently audited</span><span>cheap</span>
       </div>
       <p>
-        IceDrive is cheap, with a client-side encryption option on paid plans. It
-        uses Twofish, a less common cipher than the usual AES. The catch:
-        <strong>that encryption implementation is proprietary and hasn't received the
-        kind of independent audit that Cryptomator or Tresorit have</strong>. It's
-        drawn real scrutiny and skepticism in the privacy community as a result. It
-        exists, it's affordable, and some people use it without issue. But verify
-        the crypto claims yourself before trusting it with anything sensitive.
+        IceDrive is cheap, with a client-side encryption option on paid plans.
+        It uses Twofish, a less common cipher than the usual AES. The catch:
+        <strong>that encryption is proprietary and hasn't had the kind of
+        independent audit that Cryptomator or Tresorit have</strong>. IceDrive
+        no longer sells lifetime plans.
+      </p>
+      <p>
+        In October 2024, ETH Zurich researchers showed that a malicious IceDrive
+        server could tamper with uploaded files and slip in new ones. The Hacker
+        News reported that IceDrive chose not to fix the problems. Some people
+        use it without issue, but verify the encryption claims yourself before
+        trusting it with anything sensitive.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Cheap first-year promos; lifetime plans still on sale</li>
+            <li>Cheap first-year promos</li>
             <li>Reasonably polished apps across platforms</li>
           </ul>
         </div>
@@ -611,13 +626,13 @@
           <ul>
             <li>Encryption is paid-only; the free plan has none</li>
             <li>Proprietary crypto implementation, not independently audited like the established E2EE players</li>
-            <li>Privacy community skepticism specifically around the encryption claims</li>
+            <li>2024 ETH Zurich study: a malicious server could alter your files</li>
             <li>Treat as "exists and is cheap" rather than a strong recommendation for sensitive files</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price">10GB free · 2TB <b>$8.99/mo</b> list · lifetime plans</span>
+        <span class="price">10GB free · 2TB <b>$8.99/mo</b> list</span>
         <span><a href="https://icedrive.net" rel="noopener">icedrive.net →</a></span>
       </div>
     </article>

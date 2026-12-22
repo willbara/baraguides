@@ -99,7 +99,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">email</span></p>
 
     <h1>Email Providers</h1>
-    <p class="updated">last updated <b>2026-12-19</b> · 6 recommendations + pgp tools · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-22</b> · 6 recommendations + pgp tools · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Email is where everything else lives: password resets, receipts, your real name.
@@ -396,20 +396,26 @@
         <span>🇳🇱 netherlands</span><span>nonprofit</span><span>imap/smtp</span><span>free</span>
       </div>
       <p>
-        Disroot isn't a company selling you a product: it's a <strong>nonprofit,
-        ethically-run collective</strong> offering email alongside a wider suite of
-        federated and open-source services (cloud storage, chat, calendars, and
-        more). It's funded by donations instead of subscriptions. Standard IMAP/SMTP
-        means any client works, and there's no upsell funnel because nothing's
-        being sold. The trade-off is the one you'd expect from volunteer-run
-        infrastructure: no uptime guarantee, no support line, and modest storage.
+        Disroot is a <strong>nonprofit, ethically-run collective</strong> in the
+        Netherlands. It offers email alongside a wider suite of federated and
+        open-source services (cloud storage, chat, calendars, and more).
+        Donations fund it instead of subscriptions. Standard IMAP/SMTP means any
+        email app works.
+      </p>
+      <p>
+        <strong>New sign-ups are closed.</strong> On 20 December 2026, Disroot
+        said it "decided to close new user registration for now", so it can fix
+        problems such as a recent storage crisis. It gave no reopening date, so
+        pick another provider if you need an address today. The other trade-off
+        is the one you'd expect from volunteer-run infrastructure: no uptime
+        guarantee, no support line, and modest storage.
       </p>
       <div class="pros-cons">
         <div class="pros">
           <h5>good</h5>
           <ul>
             <li>Nonprofit, donation-funded: no ads, no data monetization incentive</li>
-            <li>Free, with standard IMAP/SMTP access</li>
+            <li>Free for existing members, with standard IMAP/SMTP access</li>
             <li>Part of a wider ethical-services suite beyond just email</li>
             <li>Custom domains: bring your own, and unlock it with a donation instead of a subscription (about 12 coffees, one-time or yearly)</li>
             <li>EU jurisdiction (Netherlands)</li>
@@ -418,6 +424,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>Closed to new sign-ups since December 2026</li>
             <li>No zero-access encryption at rest: trust is in the collective's ethics, not cryptography</li>
             <li>Volunteer-run: no uptime guarantee or paid support</li>
             <li>Modest default storage; donations keep the lights on, so consider chipping in</li>
@@ -425,7 +432,7 @@
         </div>
       </div>
       <div class="p-foot">
-        <span class="price"><b>free</b>, donation-funded</span>
+        <span class="price"><b>free</b>, donation-funded · sign-ups closed</span>
         <span><a href="https://disroot.org" rel="noopener">disroot.org →</a></span>
       </div>
     </article>
@@ -455,7 +462,7 @@
             <td class="name">StartMail</td><td>🇳🇱 NL</td><td class="part">vault-based</td><td class="yes">yes</td><td class="yes">yes</td><td class="no">trial</td><td>~$5/mo</td>
           </tr>
           <tr>
-            <td class="name">Disroot</td><td>🇳🇱 NL</td><td class="no">no</td><td class="yes">yes</td><td class="no">no</td><td class="yes">yes</td><td>free</td>
+            <td class="name">Disroot</td><td>🇳🇱 NL</td><td class="no">no</td><td class="yes">yes</td><td class="part">for donors</td><td class="part">sign-ups closed</td><td>free</td>
           </tr>
         </tbody>
       </table>
@@ -658,8 +665,14 @@
       </div>
       <p>
         Thunderbird has had OpenPGP built in since version 78 in 2020, with
-        <strong>no separate GnuPG install required</strong>. For most people this is
-        the lowest-friction way to actually use PGP.
+        <strong>no separate GnuPG install required</strong>. For most people
+        this is the lowest-friction way to actually use PGP.
+      </p>
+      <p>
+        Keep it updated. In November 2026, Mozilla fixed a critical flaw that
+        let an attacker show a fake sender on a message with a valid OpenPGP
+        signature. You need version 161 or later, or 153.8 or later on the
+        long-term release.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -675,6 +688,7 @@
           <ul>
             <li>Uses the RNP library, which follows LibrePGP: the standards note at the top of this section applies here too</li>
             <li>Desktop only: on Android, Thunderbird hands OpenPGP to OpenKeychain instead</li>
+            <li>Critical fake-sender flaw fixed in 161 and 153.8 (November 2026)</li>
           </ul>
         </div>
       </div>
@@ -698,10 +712,10 @@
         revocable.
       </p>
       <p>
-        <strong>Pick a recovery address outside your main ecosystem.</strong> A free
-        account at an ethically run independent provider like Disroot makes a solid
-        recovery or backup address, meaningful redundancy without re-concentrating
-        everything in one company's hands.
+        <strong>Pick a recovery address outside your main ecosystem.</strong> A cheap
+        account at an independent provider like Posteo (€1 a month) makes a solid
+        recovery or backup address. You get real redundancy without putting everything
+        back in one company's hands.
       </p>
       <p>
         <strong>Migrate in layers.</strong> Forward your old inbox to the new one, move
