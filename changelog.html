@@ -3479,6 +3479,7 @@
     </div>
 
   </div>
+  <button type="button" class="log-more" hidden>show more</button>
 
 </main>
 
@@ -3520,6 +3521,9 @@
     const count = bar.querySelector('.log-count');
     const reset = bar.querySelector('.log-reset');
     const empty = document.querySelector('.log-empty');
+    const more = document.querySelector('.log-more');
+    const PAGE = 20;
+    let limit = PAGE;
     const TYPES = { add: 'additions', update: 'updates', fix: 'corrections', remove: 'removals' };
 
     function categoryOf(el) {
@@ -3552,7 +3556,7 @@
       b.textContent = label;
       b.dataset.type = value;
       if (value) b.className = 'lt-' + value;
-      b.addEventListener('click', () => { type = value; apply(); });
+      b.addEventListener('click', () => { type = value; refilter(); });
       typesBox.appendChild(b);
       return b;
     });
@@ -3564,9 +3568,10 @@
         const ok = (!cat.value || d.cat === cat.value) &&
                    (!type || d.type === type) &&
                    words.every(w => d.text.includes(w));
-        d.el.hidden = !ok;
+        if (ok) shown++;
+        d.el.hidden = !ok || shown > limit;
         d.el.classList.remove('last-shown');
-        if (ok) { shown++; last = d.el; }
+        if (!d.el.hidden) last = d.el;
       });
       if (last) last.classList.add('last-shown');
       buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.type === type));
@@ -3574,6 +3579,8 @@
       count.textContent = filtered ? shown + ' of ' + data.length + ' entries' : data.length + ' entries';
       reset.hidden = !(words.length || cat.value || type);
       empty.hidden = shown > 0;
+      more.hidden = shown <= limit;
+      more.textContent = 'show more (' + (shown - limit) + ' older)';
       if (skipUrl) return;
       const params = new URLSearchParams();
       if (cat.value) params.set('cat', cat.value);
@@ -3583,14 +3590,17 @@
       history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
     }
 
+    function refilter() { limit = PAGE; apply(); }
+
     const params = new URLSearchParams(location.search);
     if (catCounts[params.get('cat')]) cat.value = params.get('cat');
     if (TYPES[params.get('type')]) type = params.get('type');
     q.value = params.get('q') || '';
 
-    q.addEventListener('input', () => apply());
-    cat.addEventListener('change', () => apply());
-    reset.addEventListener('click', () => { q.value = ''; cat.value = ''; type = ''; apply(); q.focus(); });
+    q.addEventListener('input', refilter);
+    cat.addEventListener('change', refilter);
+    reset.addEventListener('click', () => { q.value = ''; cat.value = ''; type = ''; refilter(); q.focus(); });
+    more.addEventListener('click', () => { limit += PAGE; apply(true); });
     bar.hidden = false;
     apply(true);
   })();

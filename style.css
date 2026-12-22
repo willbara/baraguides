@@ -97,20 +97,13 @@ nav.top {
 .site-search li a .cat { color: var(--fg-mute); font-size: 12px; white-space: nowrap; }
 .site-search li.empty { padding: 7px 10px; font: 400 13px var(--mono); color: var(--fg-mute); }
 @media (max-width: 480px) {
-  .site-search { width: min(200px, 45vw); margin-right: 10px; }
+  .site-search input::placeholder { font-size: 13px; }
+  .site-search input { text-overflow: ellipsis; }
   /* the field is too narrow to hold results; drop them full-width under the
      nav (sticky nav.top is the containing block once .site-search is static) */
   .site-search { position: static; }
   .site-search ul { left: 24px; right: 24px; top: 56px; }
 }
-/* touch screens: iOS Safari zooms into any field under 16px on focus and stays
-   zoomed, so text fields go to 16px; filter buttons get a thumb-sized height */
-@media (pointer: coarse) {
-  .site-search input, .log-filter input, .log-filter select { font-size: 16px; }
-  .log-filter input, .log-filter select { min-height: 40px; }
-  .log-filter .log-types button { padding: 6px 12px; }
-}
-
 /* ---------- hero (landing / threat modeling) ---------- */
 header.hero {
   padding: 96px 0 72px;
@@ -620,7 +613,13 @@ aside.guide li a.d-red    { --dot: var(--red); }
 .lt-remove { color: var(--red);    border-color: var(--red);    }
 .log-links { font-family: var(--mono); font-size: 12.5px; color: var(--fg-mute); }
 .log-entry.last-shown { border-bottom: none; }
-.log-entry[hidden], .log-filter[hidden], .log-empty[hidden], .log-reset[hidden] { display: none; }
+.log-entry[hidden], .log-filter[hidden], .log-empty[hidden], .log-reset[hidden], .log-more[hidden] { display: none; }
+.log-more {
+  display: block; width: 100%; max-width: 800px; min-height: 44px; margin-top: 16px;
+  font: 400 13px var(--mono); color: var(--fg-dim); cursor: pointer;
+  background: transparent; border: 1px solid var(--bg2); border-radius: var(--radius);
+}
+.log-more:hover { background: var(--bg1); color: var(--fg); }
 
 /* changelog filter bar (behavior lives in the changelog.html inline script) */
 .log-filter {
@@ -699,12 +698,17 @@ footer { border-top: 1px solid var(--bg1); background: var(--bg-hard); padding: 
   .cats li a svg { display: none; }
   .cats .divider { display: none; }
   .cats .label { padding-left: 2px; }
-  .criteria, .criteria.three, .pros-cons { grid-template-columns: 1fr; }
+  .cats .divider + .label { margin-top: 20px; }
+  .criteria.three { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .criteria, .pros-cons { grid-template-columns: 1fr; }
 }
 @media (max-width: 860px) {
   .grid { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 760px) {
+@media (max-width: 860px) {
+  .site-search { flex: 1; width: auto; min-width: 0; max-width: 360px; margin: 0 12px 0 auto; }
   .nav-links { display: none; }
   .nav-toggle {
     display: block; background: none; border: 1px solid var(--bg2);
@@ -723,6 +727,10 @@ footer { border-top: 1px solid var(--bg1); background: var(--bg-hard); padding: 
   .grid { grid-template-columns: 1fr; }
   .log-entry { grid-template-columns: 1fr; gap: 6px; }
   .log-filter select { flex-grow: 1; }
+  section.quick { padding-top: 48px; }
+  section.note { padding: 48px 0 56px; }
+  .note-inner { padding-top: 36px; }
+  .log-tag, .log-types button, .chg, .tmx .cell .badge { font-size: 12px; }
 }
 @media (max-width: 687px) {
   /* tables (min-width 640) always overflow at this width; fade the clipped
@@ -754,4 +762,64 @@ footer { border-top: 1px solid var(--bg1); background: var(--bg-hard); padding: 
   main .provider { padding: 22px 18px; }
   thead th { padding: 10px 12px; }
   tbody td { padding: 9px 12px; }
+}
+
+/* ---------- comparison tables on phones: names stay put while swiping ---------- */
+@media (max-width: 687px) {
+  table:not(.ladder) td.name, table:not(.ladder) thead th:first-child {
+    position: sticky; left: 0; z-index: 1;
+    box-shadow: inset -1px 0 0 var(--bg2);
+  }
+  table:not(.ladder) td.name { background: var(--bg-hard); max-width: 38vw; }
+  table:not(.ladder) tr:nth-child(even) td.name {
+    background: color-mix(in srgb, var(--bg) 55%, var(--bg-hard));
+  }
+}
+
+/* ---------- setups ladder: one block per job instead of a sideways scroll ---------- */
+/* 808px = the table's 760px minimum plus page padding */
+@media (max-width: 808px) {
+  .table-scroll:has(.ladder) { -webkit-mask-image: none; mask-image: none; animation: none; }
+  .ladder, .ladder tbody, .ladder tr, .ladder tbody td { display: block; }
+  .ladder { min-width: 0; }
+  .ladder thead { display: none; }
+  .ladder td.name { position: static; padding-bottom: 4px; border-bottom: none; font-size: 15px; }
+  .ladder tbody tr:not(.group) { border-bottom: 1px solid var(--bg2); padding-bottom: 8px; }
+  .ladder tbody tr:last-child { border-bottom: none; }
+  .ladder tbody tr:not(.group) td:not(.name) {
+    position: relative; padding: 5px 14px 5px 122px; border: none;
+  }
+  .ladder tbody td:not(.name):nth-child(n+2)::before {
+    position: absolute; left: 14px; top: 7px;
+    font-family: var(--mono); font-size: 12px;
+  }
+  .ladder tbody td:nth-child(2)::before { content: "Essentials"; color: var(--green); }
+  .ladder tbody td:nth-child(3)::before { content: "Standard";   color: var(--yellow); }
+  .ladder tbody td:nth-child(4)::before { content: "Hardened";   color: var(--red); }
+}
+
+/* ---------- long badges wrap on the narrowest phones ---------- */
+@media (max-width: 360px) {
+  .wrap { padding: 0 18px; }
+  .verdict { white-space: normal; }
+}
+
+/* ---------- touch screens (kept last so these sizes win) ---------- */
+@media (pointer: coarse) {
+  /* iOS Safari zooms into any field under 16px on focus and stays zoomed */
+  .site-search input, .log-filter input, .log-filter select { font-size: 16px; }
+
+  /* thumb-sized controls */
+  .site-search input, .nav-toggle, .cats-toggle,
+  .log-filter input, .log-filter select, .log-filter .log-types button { min-height: 44px; }
+  .log-filter .log-types button { padding: 6px 12px; }
+  .nav-links a, .cats li a, .site-search li a { min-height: 44px; }
+  .nav-links a, .cats li a { display: flex; align-items: center; }
+  .site-search li a { align-items: center; }
+  .nav-toggle, .cats-toggle { min-width: 64px; }
+
+  /* text links: bigger hit area, same layout */
+  .wordmark, .p-foot a, .foot a, .log-links a, .log-reset {
+    display: inline-block; padding: 12px 4px; margin: -12px -4px;
+  }
 }
