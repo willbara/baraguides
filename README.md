@@ -53,7 +53,7 @@
 
 Pure static HTML and CSS, no backend. All shared styling lives in one
 `style.css`: Gruvbox dark palette, with **Bitter**, **IBM Plex Sans**, and
-**IBM Plex Mono** via Google Fonts.
+**IBM Plex Mono** self-hosted from `fonts/`.
 
 Site-wide search lives in `site-search/`, matching against service names,
 categories, and pills, with results dropping down from the header on every
