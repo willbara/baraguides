@@ -390,7 +390,7 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 ##### Cryptomator · *the keep-your-cloud pick*
 
-`e2ee` · `open source` · `audited` · `no account` · `free tier`
+`e2ee` · `open source` · `no account` · `free tier`
 
 ##### Nextcloud · *the self-hosted pick*
 
@@ -470,7 +470,7 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 `open source` · `local-first` · `no account` · `free`
 
-##### OpenOffice · *the legacy pick*
+##### OpenOffice · *the legacy one, not a pick*
 
 `open source` · `local-first` · `free`
 

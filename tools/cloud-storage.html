@@ -96,7 +96,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">storage</span></p>
 
     <h1>Cloud Storage &amp; Sync</h1>
-    <p class="updated">last updated <b>2026-12-22</b> · 11 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-23</b> · 9 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Google Drive and Dropbox can read every file you give them: that's how search,
@@ -191,9 +191,9 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit published</li>
             <li>Free 10GB may be withheld on VPN or Tor signups</li>
             <li>Smaller company, slower release cadence</li>
-            <li>No published independent audit yet</li>
             <li>Collaboration features are thinner than the big suites</li>
           </ul>
         </div>
@@ -230,8 +230,9 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Ernst &amp; Young, 2019, with later testing</li>
             <li>Reference-quality E2EE clients on every platform</li>
-            <li>Long audit history; Swiss jurisdiction (Swiss Post ownership)</li>
+            <li>Swiss jurisdiction (Swiss Post ownership)</li>
             <li>Granular sharing, permissions, and team features that actually work</li>
             <li>Free Basic plan now exists (3GB, 500MB file limit, 2 devices)</li>
           </ul>
@@ -285,6 +286,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found</li>
             <li>Two devices must be on(line) to sync; an always-on node fixes this</li>
             <li>No web access or share links: it's sync, not a cloud drive</li>
             <li>Official Android app ended in 2024; a community fork continues</li>
@@ -328,6 +330,7 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Securitum, 2021 and 2022</li>
             <li>E2EE by default with zero configuration</li>
             <li>Password-protected, expiring share links</li>
             <li>Mobile photo backup that replaces Google Photos for storage</li>
@@ -357,7 +360,7 @@
         <span class="verdict">the keep-your-cloud pick</span>
       </div>
       <div class="meta">
-        <span>e2ee</span><span>open source</span><span>audited</span><span>no account</span><span>free tier</span>
+        <span>e2ee</span><span>open source</span><span>no account</span><span>free tier</span>
       </div>
       <p>
         Cryptomator is a <strong>transparent encryption layer for storage you
@@ -380,13 +383,14 @@
           <h5>good</h5>
           <ul>
             <li>Makes any cloud zero-knowledge after the fact</li>
-            <li>Open source with published independent audits</li>
+            <li>Open source</li>
             <li>Desktop apps free; no account, no subscription</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>Partial audit: Cure53, 2017, encryption libraries only</li>
             <li>Encrypted files can't use the provider's web preview/search/sharing</li>
             <li>Mobile apps are read-only until you pay, separately per platform</li>
             <li>Filename/structure metadata protection has limits; read their docs</li>
@@ -422,6 +426,7 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: mgm security partners, for Germany's BSI (2025)</li>
             <li>You own the server, the data, and the jurisdiction entirely</li>
             <li>Replaces files, calendar, contacts, and office docs in one suite</li>
             <li>Open source with a large plugin/app ecosystem</li>
@@ -479,6 +484,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found; ISO certificate only</li>
             <li>No Swiss data center: storage regions are US (Dallas) or EU (Luxembourg) only</li>
             <li>Client-side encryption is <strong>not on by default</strong>: it's a separate paid add-on</li>
             <li>2024 ETH Zurich study: a malicious server could defeat the add-on</li>
@@ -527,9 +533,9 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found</li>
             <li>Checkered ownership and legal history from the Kim Dotcom era</li>
             <li>2022 ETH Zurich attacks on its encryption; full fix unconfirmed</li>
-            <li>Less independent audit history than Tresorit or Cryptomator</li>
             <li>Only the SDK is open source; app code is review-only</li>
             <li>Sharing features can undercut the zero-knowledge story if used carelessly</li>
           </ul>
@@ -567,10 +573,10 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Cure53, 2023 and 2025; serious issues fixed</li>
             <li>End-to-end encrypted photo and video backup, automatic on mobile</li>
             <li>Open source clients and server</li>
             <li>From the same team behind Ente Auth: consistent track record</li>
-            <li>Cure53 audits in 2023 and 2025; critical and high issues fixed</li>
           </ul>
         </div>
         <div class="cons">
@@ -586,6 +592,8 @@
         <span><a href="https://ente.com" rel="noopener">ente.com →</a></span>
       </div>
     </article>
+
+    <p class="section-label">popular, but not recommended</p>
 
     <!-- IceDrive -->
     <article class="provider a-red reveal" id="icedrive">
@@ -621,8 +629,9 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit: its proprietary encryption is unreviewed</li>
             <li>Encryption is paid-only; the free plan has none</li>
-            <li>Proprietary crypto implementation, not independently audited like the established E2EE players</li>
+            <li>Uses its own proprietary encryption</li>
             <li>2024 ETH Zurich study: a malicious server could alter your files</li>
             <li>Treat as "exists and is cheap" rather than a strong recommendation for sensitive files</li>
           </ul>
@@ -660,8 +669,8 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Securitum twice, latest 2025, no major flaws</li>
             <li>Zero-knowledge encryption claims, with post-quantum cryptography marketing</li>
-            <li>Independently audited twice by Securitum, most recently Aug 2025, no major flaws found</li>
             <li>Fully open source: both client and server code</li>
             <li>EU-based (Spain), competitive pricing; GDPR, ISO 27001, SOC 2, HIPAA certified</li>
           </ul>

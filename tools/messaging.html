@@ -96,7 +96,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">messaging</span></p>
 
     <h1>Messengers</h1>
-    <p class="updated">last updated <b>2026-12-22</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-23</b> · 7 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Before picking a messenger, frame it as <strong>platform replacement</strong>:
@@ -208,12 +208,13 @@
             <li>Usernames let you chat without sharing your number</li>
             <li>Encrypted backups move your history to a new phone</li>
             <li>Automatic key verification catches swapped contact keys</li>
-            <li>Nonprofit, open source, and heavily audited</li>
+            <li>Nonprofit and open source</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>Partial audit: encryption design checked, no recent app audit found</li>
             <li>Phone number still required to register</li>
             <li>Centralized: one service, one US-based operator</li>
             <li>Desktop app must be linked to a phone first</li>
@@ -264,6 +265,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>Partial audit: PQ3 encryption design and code reviewed (2024)</li>
             <li>iCloud backups aren't end-to-end encrypted unless you opt in, and UK users can't</li>
             <li>Encrypted RCS with Android is still beta and partial</li>
             <li>Closed source and Apple-only</li>
@@ -302,17 +304,16 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Trail of Bits, three times, latest 2026</li>
             <li>No identifier means nothing to subpoena, leak, or piece together</li>
             <li>Privacy comes from the design, not a promise</li>
             <li>Open source, with relays you can host yourself</li>
-            <li>Audited three times by Trail of Bits, latest in 2026</li>
             <li>Built to withstand future quantum computers</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Shorter audit history than Signal's</li>
             <li>Multi-device use and delivery still have rough edges</li>
             <li>Small network: you'll be onboarding contacts yourself</li>
             <li>For-profit company that is now crowdfunding</li>
@@ -354,6 +355,7 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Least Authority (2022), MGM for Germany's BSI (2023)</li>
             <li>No central operator: run your own server or pick any</li>
             <li>Encrypted DMs and private rooms (check your app's defaults)</li>
             <li>Rich rooms, threads, and bridges to other messengers</li>
@@ -401,6 +403,7 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Cure53 (2017), Radically Open Security (2023)</li>
             <li>No central anything: nothing to block, seize, or log</li>
             <li>Works without internet over Bluetooth or Wi-Fi</li>
             <li>Traffic goes over Tor, with no phone number or email</li>
@@ -449,10 +452,11 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Assured checked the mobile apps (2026)</li>
             <li>No phone number or email, just a random ID</li>
             <li>One-time purchase, not a subscription</li>
             <li>Swiss jurisdiction and minimal metadata by design</li>
-            <li>Independently audited; most code is open source</li>
+            <li>Most app code is open source</li>
           </ul>
         </div>
         <div class="cons">
@@ -501,6 +505,7 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Quarkslab, 2021</li>
             <li>No phone number, email, or other identifier required</li>
             <li>No central server to compel; community-run nodes relay messages</li>
             <li>Open source apps and protocol</li>
@@ -522,6 +527,8 @@
         <span><a href="https://getsession.org" rel="noopener">getsession.org →</a></span>
       </div>
     </article>
+
+    <p class="section-label">popular, but not recommended</p>
 
     <!-- Telegram -->
     <article class="provider a-red reveal" id="telegram">
@@ -556,6 +563,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found</li>
             <li>Telegram holds the decryption keys for regular and group chats, so they aren't true end-to-end encryption</li>
             <li>Secret Chats are end-to-end encrypted but off by default, and missing on Windows and Linux desktop</li>
             <li>Custom MTProto encryption, far less examined than Signal's</li>

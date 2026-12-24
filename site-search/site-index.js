@@ -1041,7 +1041,6 @@ window.SITE_INDEX = [
     "pills": [
       "e2ee",
       "open source",
-      "audited",
       "no account",
       "free tier"
     ]

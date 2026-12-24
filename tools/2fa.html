@@ -96,7 +96,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">2fa</span></p>
 
     <h1>2FA &amp; Hardware Keys</h1>
-    <p class="updated">last updated <b>2026-12-19</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-23</b> · 5 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       A second factor means a stolen password isn't enough. The jump from
@@ -202,6 +202,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found; certifications only</li>
             <li>Closed-source firmware: you're trusting Yubico</li>
             <li>Around €69 each, and you need two</li>
             <li>Firmware can't be updated: a flaw means a new key</li>
@@ -241,7 +242,7 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
-            <li>Open-source firmware that anyone can audit</li>
+            <li>Open-source firmware anyone can inspect</li>
             <li>Updatable: security fixes don't require new hardware</li>
             <li>EU-based company, privacy-first by charter</li>
           </ul>
@@ -249,6 +250,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found for the Nitrokey 3</li>
             <li>Some advanced features landed later than Yubico's equivalents</li>
             <li>Less tested against obscure enterprise systems</li>
             <li>Only the 3A Mini model is FIDO-certified</li>
@@ -290,6 +292,7 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit found</li>
             <li>Android only: iPhone users want Ente Auth or Proton Auth</li>
             <li>You set up your own backups</li>
             <li>Codes can still be phished</li>
@@ -328,8 +331,9 @@
         <div class="pros">
           <h5>good</h5>
           <ul>
+            <li>Audited: Cure53, encryption (2023) and servers (2025)</li>
             <li>E2EE multi-device sync: lost phone, zero drama</li>
-            <li>Open source, with Cure53 audits of its encryption and servers</li>
+            <li>Open source</li>
             <li>Works offline; sync account is optional</li>
           </ul>
         </div>
@@ -385,8 +389,8 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
+            <li>No audit published yet</li>
             <li>Newer than Aegis or Ente Auth, so a short track record</li>
-            <li>No independent audit published yet</li>
             <li>No feature edge over Ente Auth</li>
             <li>Codes can still be phished</li>
           </ul>
