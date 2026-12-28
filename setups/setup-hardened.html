@@ -66,7 +66,7 @@
   <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">setups</a><span class="sep">/</span><span class="here">hardened</span></p>
 
   <h1>Hardened Setup</h1>
-  <p class="updated">last updated <b>2026-11-05</b> · 10 changes · weeks, then a practice · <a href="../changelog.html">what changed</a></p>
+  <p class="updated">last updated <b>2026-12-27</b> · 10 changes · weeks, then a practice · <a href="../changelog.html">what changed</a></p>
 
   <p class="intro">
     Hardened is the strongest practical setup on this site, for people with a real threat.
@@ -138,11 +138,12 @@
       permissions, and an install process you can verify.
     </p>
     <ol class="steps">
-      <li>Buy a supported Pixel, in cash and in person if purchase records are part of
-      your threat. Install with the official web installer from a computer you trust and
+      <li>Buy a Pixel 8 or newer (Pixel 11 support is still experimental), in cash and in
+      person if purchase records are part of your threat. Install with the official web installer from a computer you trust and
       verify the fingerprints it shows.</li>
       <li>Set a strong unlock passphrase, turn on the duress PIN (a second PIN that wipes
-      the phone), and turn on auto-reboot so a seized phone returns to locked storage.</li>
+      the phone), and turn on auto-reboot so a seized phone returns to locked storage. A
+      US man faces a federal charge after allegedly using a duress PIN at an airport search.</li>
       <li>Get apps from F-Droid and Aurora Store. If you need Google Play, install it in a
       separate profile. Deny network access to any app that doesn't need it.</li>
     </ol>
@@ -253,14 +254,15 @@
     </p>
     <ol class="steps">
       <li>Install Session and create an account. Share your ID only inside the right
-      compartment, and turn on disappearing messages by default.</li>
+      compartment, and turn on disappearing messages in each chat.</li>
       <li>Confirm each contact's ID in person or over a channel you already trust, so
       nobody can slip in an impostor.</li>
       <li>If you use Signal for anything sensitive, share only your username, turn on
       registration lock, and relay calls through Signal's servers so the other person
       can't see your IP address. Verify safety numbers (a code that proves you're talking
       to the right person) with anyone whose thread matters.</li>
-      <li>Install Briar (a messenger that needs no servers) with your closest contacts,
+      <li>Install Briar (an Android messenger that needs no servers, now getting only
+      fixes) with your closest contacts,
       agreed on <em>before</em> the day the internet gets weird.</li>
     </ol>
     <div class="p-foot">
@@ -287,6 +289,11 @@
       <strong>Why Thunderbird:</strong> OpenPGP is built in, so there is no separate program
       or plugin to install. The Email Providers page calls it the lowest-friction way to
       actually use PGP.
+    </p>
+    <p>
+      <strong>Update first:</strong> November 2026 brought critical fixes. You need
+      Thunderbird 161 or later (153.8 on the long-term release), or Gpg4win 5.1.2 or
+      later.
     </p>
     <p>
       <strong>Know the catch:</strong> PGP leaves subject lines, addresses, and most headers
@@ -340,7 +347,8 @@
       <li>On your phone, install Orbot and route only the apps that need it. The rest keep
       full speed.</li>
       <li>If your network blocks Tor, turn on Snowflake. It makes volunteers' ordinary
-      browsers act as disposable entry points.</li>
+      browsers act as disposable entry points. If that is blocked too, try a WebTunnel
+      bridge.</li>
     </ol>
     <div class="p-foot">
       <span>trade-offs and alternatives</span>

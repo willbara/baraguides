@@ -92,7 +92,7 @@ Plain list of every service on the site, by category. Everything else (reviews, 
 
 ##### Obscura VPN · *the split-trust pick*
 
-`multihop` · `wireguard` · `audited` · `paid`
+`🇺🇸 usa` · `multihop` · `wireguard` · `audited` · `paid`
 
 ##### AzireVPN · *the blind-operator pick*
 

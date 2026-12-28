@@ -244,6 +244,7 @@ window.SITE_INDEX = [
     "page": "tools/vpns.html",
     "anchor": "obscura-vpn",
     "pills": [
+      "🇺🇸 usa",
       "multihop",
       "wireguard",
       "audited",

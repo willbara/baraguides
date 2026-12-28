@@ -96,7 +96,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">email</span></p>
 
     <h1>Email Providers</h1>
-    <p class="updated">last updated <b>2026-12-23</b> · 6 recommendations + pgp tools · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-27</b> · 6 recommendations + pgp tools · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Email is where everything else lives: password resets, receipts, your real name.
@@ -193,7 +193,7 @@
             <li>Audited: regular outside audits, such as Securitum (2021)</li>
             <li>Zero-access storage; E2EE between Proton users and via PGP</li>
             <li>Polished apps on every platform</li>
-            <li>Custom domains, catch-all, and built-in aliasing on paid plans</li>
+            <li>Custom domains, catch-all, and aliases on paid plans (10 on Mail Plus)</li>
             <li>Long track record</li>
             <li>Optional quantum-resistant encryption on all plans, new emails only</li>
           </ul>
@@ -602,14 +602,14 @@
           <h5>good</h5>
           <ul>
             <li>GPG Keychain and the command-line tools are free</li>
-            <li>GPG Mail works on macOS Sequoia 15.5+, GPGTools' own recommended setup</li>
-            <li>A Tahoe-compatible beta already exists</li>
+            <li>A GPG Mail beta covers Sequoia, Tahoe, and macOS 27</li>
           </ul>
         </div>
         <div class="cons">
           <h5>mind the</h5>
           <ul>
             <li>No audit found</li>
+            <li>GPG Mail 8 is still a beta and can't encrypt drafts</li>
             <li>macOS Tahoe crashes Apple Mail on certain GPG Mail banners; GPGTools says macOS 27 fixes it</li>
             <li>GPG Mail is paid; version 8 becomes a yearly subscription, with credit for old plans</li>
             <li>Users have publicly asked whether the project is still maintained; a maintainer responds, but the communication gap is real</li>
@@ -715,9 +715,9 @@
       </p>
       <p>
         <strong>Don't hand your address to everyone.</strong> Pair your provider with an
-        aliasing service (SimpleLogin, addy.io, or the aliasing built into Proton's paid
-        plans and StartMail): a unique alias per signup means leaks are traceable and
-        revocable.
+        aliasing service (SimpleLogin, addy.io, or the aliasing built into Proton
+        Unlimited, Pass Plus, and StartMail): a unique alias per signup means leaks
+        are traceable and revocable.
       </p>
       <p>
         <strong>Pick a recovery address outside your main ecosystem.</strong> A cheap

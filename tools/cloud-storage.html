@@ -96,7 +96,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">storage</span></p>
 
     <h1>Cloud Storage &amp; Sync</h1>
-    <p class="updated">last updated <b>2026-12-23</b> · 9 recommendations · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-27</b> · 9 recommendations · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       Google Drive and Dropbox can read every file you give them: that's how search,
@@ -221,10 +221,10 @@
         pace or size gives you pause, this is the premium answer.
       </p>
       <p>
-        Tresorit says its latest penetration test (a hired attack on its own
-        systems) ran in late 2025. The firm is unnamed, and Tresorit says it found
-        no critical or high-severity issues. Personal plans are Lite (50GB), Essential
-        (1TB), and Pro (4TB).
+        In December 2026, Swiss Post Cybersecurity ran a penetration test (a hired
+        attack on Tresorit's systems) and found no critical or high-severity
+        issues. That firm belongs to Swiss Post, which also owns Tresorit. Personal
+        plans are Lite (50GB), Essential (1TB), and Pro (4TB).
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -240,14 +240,14 @@
         <div class="cons">
           <h5>mind the</h5>
           <ul>
-            <li>Priciest entry on this page by a clear margin</li>
+            <li>Pricey for the space: about €4 a month for 50GB</li>
             <li>Enterprise focus, so personal plans feel like a side door</li>
             <li>Free tier is real but tight: small storage and a 500MB file-size cap</li>
           </ul>
         </div>
       </div>
       <div class="p-foot">
-        <span class="price">free 3GB Basic · paid from <b>~$14/mo</b></span>
+        <span class="price">free 3GB Basic · paid from <b>~€4/mo</b></span>
         <span><a href="https://tresorit.com" rel="noopener">tresorit.com →</a></span>
       </div>
     </article>
@@ -272,6 +272,12 @@
         On phones, the official Android app was discontinued in December 2024. A
         community app, Syncthing-Fork, carries on. Syncthing's own FAQ says it has no
         plans to support iOS.
+      </p>
+      <p>
+        Update to Syncthing 2.2.0 or later. In older versions, a device you trust
+        could get data from folders you had not shared with it. On Android, update
+        Syncthing-Fork to 2.2.0.2 or later, because another app on your phone
+        could take control of some older versions.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -365,18 +371,18 @@
       <p>
         Cryptomator is a <strong>transparent encryption layer for storage you
         already have</strong>. Point it at Dropbox, Google Drive, or OneDrive
-        and it creates a vault the provider sees only as encrypted noise. It's
-        the pragmatic answer when work, family, or inertia keeps you on a
-        big-tech cloud but the contents are nobody's business. Its mobile apps
-        rose to €29.99 in January 2026, and they rise to €39.99 on 1 January
-        2027.
+        and it creates a vault the provider sees only as encrypted noise. It suits
+        anyone kept on a big-tech cloud by work, family, or habit. Its mobile apps
+        rise from €29.99 to €39.99 on 1 January 2027.
       </p>
       <p>
-        On Android, update to version 2.1.0 or later. Versions from 1.10.0 on
-        had a flaw in automatic photo upload. If an upload stopped because you
-        had to sign in again, tapping the notification could send photos to your
-        cloud unencrypted. If you used that feature, check your cloud's main
-        folder for stray photos.
+        On desktop, update to 1.20.0 or later. Older versions could write your
+        recovery key into the log file and error window if you mistyped it. If
+        you shared either, treat that vault as exposed. On Android, update to
+        3.2.0 or later, which stops WebDAV (a way to connect some cloud servers)
+        passwords leaking to other servers. Versions before 2.1.0 could also
+        upload some photos unencrypted, so check your cloud's main folder for
+        strays.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -394,7 +400,7 @@
             <li>Encrypted files can't use the provider's web preview/search/sharing</li>
             <li>Mobile apps are read-only until you pay, separately per platform</li>
             <li>Filename/structure metadata protection has limits; read their docs</li>
-            <li>Android before 2.1.0 could upload some photos unencrypted</li>
+            <li>Older versions could log recovery keys or upload photos unencrypted</li>
           </ul>
         </div>
       </div>
@@ -421,6 +427,11 @@
         worse than the big-tech cloud you left. It's worth it if you want full
         control and don't mind the setup work; otherwise one of the turnkey options
         above is the better fit.
+      </p>
+      <p>
+        Attackers broke into servers in late 2026 through the "Built-in CODE
+        Server" office add-on. If you installed it, update it to 26.4.303 or
+        later.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -566,8 +577,9 @@
       <p>
         Cure53, an outside security firm, reviewed Ente's platform in March 2023 and
         October 2025. Ente fixed 12 of the 15 issues from 2025, including every
-        critical and high one. In February 2026 Ente also launched Locker, a separate
-        app for documents and notes.
+        critical and high one. A week-long review by Trail of Bits, another
+        security firm, found no critical issues in November 2026. In February 2026
+        Ente also launched Locker, a separate app for documents and notes.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -704,7 +716,7 @@
             <td class="name">Filen</td><td>e2ee cloud</td><td class="yes">no</td><td class="yes">yes (all clients on GitHub)</td><td class="yes">yes</td><td>free–€2/mo</td>
           </tr>
           <tr>
-            <td class="name">Tresorit</td><td>e2ee cloud</td><td class="yes">no</td><td class="no">no (closed)</td><td class="yes">yes</td><td>free–~$14/mo</td>
+            <td class="name">Tresorit</td><td>e2ee cloud</td><td class="yes">no</td><td class="no">no (closed)</td><td class="yes">yes</td><td>free–~€4/mo</td>
           </tr>
           <tr>
             <td class="name">Syncthing</td><td>p2p sync</td><td class="yes">no provider</td><td class="yes">yes (fully)</td><td class="no">no</td><td>free</td>

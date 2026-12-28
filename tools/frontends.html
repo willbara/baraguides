@@ -96,7 +96,7 @@
     <p class="crumb"><a href="../index.html">~</a><span class="sep">/</span><a href="index.html">tools</a><span class="sep">/</span><span class="here">frontends</span></p>
 
     <h1>Privacy Frontends</h1>
-    <p class="updated">last updated <b>2026-12-23</b> · 7 tools · <a href="../changelog.html">what changed</a></p>
+    <p class="updated">last updated <b>2026-12-27</b> · 7 tools · <a href="../changelog.html">what changed</a></p>
 
     <p class="intro">
       You don't need an account, an app, or an ad profile to watch a YouTube video
@@ -220,10 +220,10 @@
         <span>web-based</span><span>self-hostable</span><span>open source</span><span>free</span>
       </div>
       <p>
-        Redlib is a lightweight Reddit frontend and the actively maintained successor
-        to Libreddit. You browse subreddits and threads with <strong>no account, no
-        ads, and no infinite-scroll tricks</strong>. You can't post or vote through
-        it; it's for reading.
+        Redlib is a lightweight Reddit frontend and the successor to Libreddit. You
+        browse subreddits and threads with <strong>no account, no ads, and no
+        infinite-scroll tricks</strong>. You can't post or vote through it; it's for
+        reading.
       </p>
       <p>
         Redlib has run into trouble. Since 20 October 2026, users have reported Reddit
@@ -231,7 +231,8 @@
         instances and forks work, and others don't. On 29 October, Reddit's
         shareholder letter said it is shifting to a logged-in-only experience, with
         tests outside the US first. Whether the two are linked is unconfirmed.
-        Redlib's latest release came on 22 October, its first since March 2025.
+        Redlib's latest release came on 22 October. Community versions (forks) are
+        built on its code, and some public instances now run one.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -320,9 +321,11 @@
         Piped is a YouTube frontend split into a frontend, a backend, and a proxy
         layer, so the video stream reaches you through the instance instead of
         straight from Google's servers. Plan to self-host it, because public
-        instances are unreliable. On 4 November 2026, seven of the 15 instances on
-        Piped's official list no longer existed at their listed addresses, and only
-        two returned video data in a test.
+        instances are unreliable. In a 27 December 2026 test, Piped's official
+        server didn't respond. Seven of the 15 instances on its official list had
+        no working address, and only two returned video data. The server code
+        hasn't changed since May, though a maintainer says the project isn't
+        dead.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -337,7 +340,7 @@
           <h5>mind the</h5>
           <ul>
             <li>No audit found</li>
-            <li>Seven of 15 listed public instances no longer exist</li>
+            <li>Official server was down when tested in December 2026</li>
             <li>LibreTube dropped public Piped instances in April 2026</li>
             <li>Self-hosting is effectively the only reliable way to run it</li>
           </ul>
@@ -418,8 +421,9 @@
         Android 6 or newer. And Google's developer verification, which makes app
         developers register with Google, began on 30 September 2026. Its first phase
         covers installs from Google Play and a few phone-maker stores in four
-        countries. Other sources follow in 2027. NewPipe's team opposes the program
-        and says it won't enroll.
+        countries. The worldwide rollout starts in January 2027 and reaches more
+        install sources over the following months. NewPipe's team opposes the
+        program and says it won't enroll.
       </p>
       <div class="pros-cons">
         <div class="pros">
@@ -507,7 +511,7 @@
             <td class="name">LibRedirect</td><td>(routes to the rest)</td><td>extension</td><td>your browser</td><td class="part">active · no chrome</td>
           </tr>
           <tr>
-            <td class="name">Redlib</td><td>Reddit</td><td>web instance</td><td>instance server</td><td class="part">active, degraded</td>
+            <td class="name">Redlib</td><td>Reddit</td><td>web instance</td><td>instance server</td><td class="part">degraded</td>
           </tr>
           <tr>
             <td class="name">Invidious</td><td>YouTube</td><td>web instance</td><td>instance server</td><td class="part">active, degraded</td>
@@ -527,7 +531,7 @@
         </tbody>
       </table>
     </div>
-    <p class="t-note">statuses checked 2026-11-04; this category moves fast, so expect drift.</p>
+    <p class="t-note">statuses checked 2026-11-04, Redlib and Piped 2026-12-27; this category moves fast, so expect drift.</p>
 
     <p class="section-label">worth knowing</p>
     <div class="notes">
@@ -557,12 +561,13 @@
         or stick to the local apps.
       </p>
       <p>
-        <strong>Android installs may change in 2027.</strong> NewPipe and LibreTube
+        <strong>Android installs change in 2027.</strong> NewPipe and LibreTube
         both come from outside the Play Store. Google's developer verification asks
         app developers to register. Since 30 September 2026 it applies to installs
         from Google Play and six phone-maker stores in Brazil, Indonesia, Singapore,
-        and Thailand. Google says direct downloads and other stores are covered when
-        it goes global in 2027. Apps from unregistered developers will then need a
+        and Thailand. The worldwide rollout starts in January 2027. Google says other
+        stores are covered by March 2027, and all install sources over several
+        months. Apps from unregistered developers will then need a
         one-time "advanced flow" to install: developer mode, a one-day wait, and a
         warning screen. Google says installing from a computer with ADB (Android's
         developer tool) is unchanged. F-Droid and NewPipe have both publicly opposed
